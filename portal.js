@@ -87,7 +87,7 @@
    if(!res.ok)return;
    const tests=await res.json();
    const test=tests.find(t=>t.id==='001'&&t.subject==='Class 12 Biology');
-   if(test){root.classList.add('hide');await window.openTestDirect(test);}
+   if(test){root.classList.add('hide');try{await window.openTestDirect(test);}catch(error){root.classList.remove('hide');root.innerHTML=shell('LOAD ERROR','Test open nahi hua','Please refresh and try again. '+String(error.message||error),'yes');showPortal();console.error(error);}}
   } else if(kind==='open-test'){
    const res=await fetch('tests.json?v=20261212-3');
    if(!res.ok)return;
