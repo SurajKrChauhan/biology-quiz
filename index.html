@@ -64,6 +64,14 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 .watermark span{font-family:Georgia,"Times New Roman",serif;font-size:clamp(9px,2.1vw,15px);font-weight:700;letter-spacing:.35px;white-space:nowrap;transform:rotate(-18deg);background:linear-gradient(110deg,rgba(255,145,190,.48),rgba(183,145,255,.48),rgba(110,205,225,.44),rgba(255,190,130,.46));-webkit-background-clip:text;background-clip:text;color:transparent;filter:blur(.25px);opacity:.25;text-shadow:0 0 9px rgba(210,170,255,.07)}
 header.top,main,footer.bottom{position:relative;z-index:1}
 @media(max-width:520px){.watermark{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:5px}.watermark span{font-size:9px;letter-spacing:0}}
+
+.subject-card{position:relative;overflow:hidden;isolation:isolate}
+.subject-card:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-62px;top:-68px;background:radial-gradient(circle,rgba(150,190,255,.17),transparent 70%);z-index:-1;pointer-events:none}
+.subject-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;margin-bottom:18px;font-size:29px;color:#cfe5ff;background:linear-gradient(145deg,rgba(91,163,255,.22),rgba(157,117,255,.16));border:1px solid rgba(180,210,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 8px 24px rgba(0,0,0,.12)}
+.chemistry-card .subject-icon{color:#d9c5ff;background:linear-gradient(145deg,rgba(172,116,255,.24),rgba(85,148,255,.13))}
+.biology-card .subject-icon{color:#a9f2cb;background:linear-gradient(145deg,rgba(53,203,139,.22),rgba(67,153,220,.14))}
+.physics-card .subject-icon{color:#a9e6ff}
+.subject-card h3{letter-spacing:-.35px}
 </style></head>
 <body>
 <div class="watermark" aria-hidden="true"><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span><span>I Love You Khushboo</span></div>
@@ -75,9 +83,9 @@ header.top,main,footer.bottom{position:relative;z-index:1}
 <section class="panel" id="subjects">
   <div class="catalog-hero"><div class="catalog-kicker">LEARN · PRACTICE · EXCEL</div><h2>Choose your subject</h2><p>Select a subject to explore available mock tests.</p></div>
   <div class="subject-grid">
-    <article class="subject-card disabled"><div><h3>Physics</h3><p>Practice tests will be added soon.</p></div><button class="btn" type="button" disabled>Coming Soon</button></article>
-    <article class="subject-card disabled"><div><h3>Chemistry</h3><p>Practice tests will be added soon.</p></div><button class="btn" type="button" disabled>Coming Soon</button></article>
-    <article class="subject-card"><div><h3>Biology</h3><p>Class 12 Biology mock tests and detailed explanations.</p></div><button class="btn" id="openBiology" type="button">Open Biology</button></article>
+    <article class="subject-card disabled physics-card"><div class="subject-icon" aria-hidden="true">⚛</div><div><h3>Physics</h3><p>Practice tests will be added soon.</p></div><button class="btn" type="button" disabled>Coming Soon</button></article>
+    <article class="subject-card disabled chemistry-card"><div class="subject-icon" aria-hidden="true">⚗</div><div><h3>Chemistry</h3><p>Practice tests will be added soon.</p></div><button class="btn" type="button" disabled>Coming Soon</button></article>
+    <article class="subject-card biology-card"><div class="subject-icon" aria-hidden="true">❀</div><div><h3>Biology</h3><p>Class 12 Biology mock tests and detailed explanations.</p></div><button class="btn" id="openBiology" type="button">Open Biology</button></article>
   </div>
 </section>
 <section class="panel" id="catalog"><div class="catalog-hero"><div class="catalog-kicker">SMART PRACTICE · CLASS 12</div><h2>Your next Biology challenge starts here.</h2><p>Practice at your own pace, get instant answer feedback, and understand every concept with explanations.</p><div class="catalog-features"><span>✦ Instant feedback</span><span>◷ Timed tests</span><span>✓ Detailed solutions</span></div></div><div class="row"><h2>Choose your test</h2><button class="btn secondary" id="subjectsHome">← Subjects</button></div><p class="muted">Select a test below to view its instructions and begin. New tests will appear here automatically.</p><div id="testList">Loading tests...</div></section>
@@ -90,4 +98,4 @@ header.top,main,footer.bottom{position:relative;z-index:1}
 <section class="panel hide result-page" id="result"><h2>Test submitted</h2><div class="result" id="summary"></div><h3>Answer review</h3><div class="review-tabs" id="reviewTabs"><button type="button" data-filter="correct" class="active">Correct</button><button type="button" data-filter="wrong">Incorrect</button><button type="button" data-filter="skipped">Skipped</button></div><div class="review-list" id="reviewList"></div><button class="btn secondary" id="home">Home</button></section>
 </main>
 <footer class="bottom hide"><div class="wrap"><button class="btn danger" id="submit">Submit Test</button><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button></div></div></footer>
-<script src="script.js?v=20261211-10" defer></script></body></html>
+<script src="script.js?v=20261211-11" defer></script></body></html>
