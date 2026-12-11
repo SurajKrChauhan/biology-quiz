@@ -67,13 +67,6 @@
   root.innerHTML=shell('SUBJECT',name,'Choose a test or chapter to continue.','yes')+'<div id="portal-content">'+content+'</div>';
   showPortal();
  }
- function showUnitFolder(){
-  state.chapter='Reproduction';
-  const chapterList='<div class="portal-chapter-list">'+biologyChapters.map((ch,i)=>'<div class="portal-chapter-row"><span class="portal-chapter-number">0'+(i+1)+'</span><span>'+ch+'</span></div>').join('')+'</div>';
-  root.innerHTML=shell('CLASS 12 BIOLOGY · COMBINED CHAPTER','Reproduction','Three reproduction chapters combined into one chapter.','yes')+
-   '<div id="portal-content"><h3 class="portal-section-title">Practice Test</h3><div class="portal-test-grid portal-folder-test-grid"><button type="button" class="portal-test portal-unit-test portal-test-file" data-action="existing-test" data-test-id="001"><span>📄</span><small>Unit VI: Reproduction</small></button></div><h3 class="portal-section-title">Topics in this Chapter</h3>'+chapterList+'</div>';
-  showPortal();
- }
  function showChapter(index){
   state.chapter=biologyChapters[index];
   root.innerHTML=shell('CHAPTER',state.chapter,'Select a test to begin.','yes')+
@@ -89,7 +82,13 @@
   const value=parts.join(':');
   if(kind==='category')showCategory(value);
   else if(kind==='subject')showSubject(value);
-  else if(kind==='unit'&&value==='reproduction')showUnitFolder();
+  else if(kind==='unit'&&value==='reproduction'){
+   const res=await fetch('tests.json?v=20261212-2');
+   if(!res.ok)return;
+   const tests=await res.json();
+   const test=tests.find(t=>t.id==='001');
+   if(test){root.classList.add('hide');await window.openTest(test);}
+  }
   else if(kind==='chapter')showChapter(Number(value));
   else if(a==='back'){
    if(state.chapter!==null)showSubject(state.subject);
