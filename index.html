@@ -148,6 +148,48 @@ header.top,main{position:relative;z-index:1}.bottom{position:fixed;z-index:10}
  .review-heading{align-items:flex-start;display:block}.review-heading p{margin-top:5px}
  .review-item{padding:13px}
 }
+
+/* Make the explanation the clearest, most readable part of each review card. */
+.review-explanation{
+ display:block!important;
+ margin:15px 0 0!important;
+ padding:15px 16px!important;
+ border:1px solid rgba(90,213,244,.58)!important;
+ border-left:4px solid #55d8f2!important;
+ border-radius:13px!important;
+ background:linear-gradient(135deg,rgba(13,92,125,.48),rgba(29,65,111,.46))!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 5px 18px rgba(0,0,0,.12)!important;
+ color:#f1fbff!important;
+ font-size:14px!important;
+ line-height:1.8!important;
+ overflow-wrap:anywhere;
+}
+.explanation-label{
+ display:flex;align-items:center;gap:8px;
+ margin:0 0 8px!important;
+ color:#75e6ff!important;
+ font-size:11px!important;
+ font-weight:900!important;
+ letter-spacing:1.35px!important;
+}
+.explanation-icon{
+ display:inline-grid;place-items:center;
+ width:23px;height:23px;border-radius:7px;
+ background:rgba(75,208,240,.16);
+ color:#8cecff;font-size:14px;
+}
+.review-explanation p{
+ margin:0!important;
+ color:#f1fbff!important;
+ font-size:14px!important;
+ line-height:1.8!important;
+ font-weight:500!important;
+}
+.review-explanation strong{color:#fff!important}
+@media(max-width:520px){
+ .review-explanation{padding:14px 13px!important;font-size:14px!important;line-height:1.75!important}
+ .review-explanation p{font-size:14px!important;line-height:1.75!important}
+}
 </style></head>
 <body>
 <header class="top"><div class="wrap">
