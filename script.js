@@ -45,9 +45,9 @@ function submitTest(auto=false){
  
 }
 $('start').addEventListener('click',()=>{if(started)return;started=true;$('intro').classList.add('hide');document.querySelector('.bottom').classList.remove('hide');interval=setInterval(tick,1000);render();});
-$('prev').addEventListener('click',()=>{if(current>0){current--;render();$('questions').scrollIntoView({behavior:'smooth',block:'start'});}});
+$('prev').addEventListener('click',()=>{if(current>0){current--;render();}});
 $('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();}});
 $('submit').addEventListener('click',()=>submitTest(false));
-$('review').addEventListener('click',()=>{$('result').classList.add('hide');$('questions').classList.remove('hide');document.querySelector('.bottom').classList.remove('hide');current=0;render();window.scrollTo(0,0);});
+$('review').addEventListener('click',()=>{$('result').classList.add('hide');$('questions').classList.remove('hide');document.querySelector('.bottom').classList.remove('hide');current=0;render();});
 $('backCatalog').addEventListener('click',showCatalog);$('home').addEventListener('click',showCatalog);
 loadCatalog().catch(error=>{$('testList').textContent='Tests load nahi ho paaye. Page refresh karein.';console.error(error);});
