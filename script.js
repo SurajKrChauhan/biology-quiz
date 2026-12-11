@@ -27,7 +27,11 @@ function render(){
  document.querySelectorAll(`input[name="q${q.n}"]`).forEach(el=>el.addEventListener('change',e=>{answers[q.n]=e.target.value;update();render();}));
  document.querySelectorAll('[data-question-index]').forEach(button=>button.addEventListener('click',()=>{current=Number(button.dataset.questionIndex);render();}));
   const nav=$('questions').querySelector('.question-nav'), activeButton=nav?.querySelector('.current');
-  if(nav&&activeButton)nav.scrollLeft=activeButton.offsetLeft-(nav.clientWidth-activeButton.offsetWidth)/2;
+  if(nav&&activeButton){
+    const navRect=nav.getBoundingClientRect(),buttonRect=activeButton.getBoundingClientRect();
+    const target=nav.scrollLeft+buttonRect.left-navRect.left-(nav.clientWidth-buttonRect.width)/2;
+    nav.scrollTo({left:Math.max(0,Math.min(target,nav.scrollWidth-nav.clientWidth)),behavior:'auto'});
+  }
  $('prev').disabled=current===0;$('next').disabled=current===questions.length-1;
 }
 function update(){const n=Object.keys(answers).length;$('bar').style.width=(n/questions.length*100)+'%';}
