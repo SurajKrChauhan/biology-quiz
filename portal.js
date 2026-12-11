@@ -58,14 +58,20 @@
   let content='';
   content+='<h3 class="portal-section-title">'+(isUG?'Complete Subject Test':'Full Syllabus Test')+'</h3><div class="portal-empty">Coming Soon</div>';
   if(isBio){
-   content+='<h3 class="portal-section-title">Available Unit Test</h3><div class="portal-test-grid"><button type="button" class="portal-test" data-action="existing-test" data-test-id="001">001</button></div>';
-   content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-grid">'+biologyChapters.map((ch,i)=>buttonCard(ch,'📘','Chapter-wise practice','chapter:'+i,false)).join('')+'</div>';
+   content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-grid portal-folder-grid">'+buttonCard('Unit VI: Reproduction','📁','3 chapters · 1 combined unit test','unit:reproduction',false)+'</div>';
   }else if(isClass12||isNeet){
    content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-empty">Coming Soon</div>';
   }else if(isUG){
    content+='<h3 class="portal-section-title">Topic-wise Tests</h3><div class="portal-empty">Coming Soon</div>';
   }
   root.innerHTML=shell('SUBJECT',name,'Choose a test or chapter to continue.','yes')+'<div id="portal-content">'+content+'</div>';
+  showPortal();
+ }
+ function showUnitFolder(){
+  state.chapter='Unit VI: Reproduction';
+  const chapterList='<div class="portal-chapter-list">'+biologyChapters.map((ch,i)=>'<div class="portal-chapter-row"><span class="portal-chapter-number">0'+(i+1)+'</span><span>'+ch+'</span></div>').join('')+'</div>';
+  root.innerHTML=shell('BIOLOGY · UNIT FOLDER','Unit VI: Reproduction','Combined practice folder for all three reproduction chapters.','yes')+
+   '<div id="portal-content"><h3 class="portal-section-title">Available Unit Test</h3><div class="portal-test-grid"><button type="button" class="portal-test portal-unit-test" data-action="existing-test" data-test-id="001"><span>001</span><small>Unit VI: Reproduction</small></button></div><h3 class="portal-section-title">Included Chapters</h3>'+chapterList+'</div>';
   showPortal();
  }
  function showChapter(index){
@@ -83,6 +89,7 @@
   const value=parts.join(':');
   if(kind==='category')showCategory(value);
   else if(kind==='subject')showSubject(value);
+  else if(kind==='unit'&&value==='reproduction')showUnitFolder();
   else if(kind==='chapter')showChapter(Number(value));
   else if(a==='back'){
    if(state.chapter!==null)showSubject(state.subject);
