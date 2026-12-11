@@ -24,7 +24,7 @@ function render(){
  const feedback=selected?`<div class="feedback ${selected===q.answer?'correct':'wrong'}"><strong>${selected===q.answer?'✓ Correct!':'✗ Incorrect'}</strong><p>Your answer: ${selected}. ${esc(q.opts[selected])}</p><p><strong>Correct answer: ${q.answer}. ${esc(q.correctText)}</strong></p><p>${esc(q.explanation)}</p><p class="lock-note">🔒 This answer is locked until the test is submitted.</p></div>`:'';
  $('questions').innerHTML=`<article class="qcard"><div class="qhead"><strong>Question ${q.n} / ${questions.length}</strong><span class="muted">${selected?'🔒 Answer locked':'Not answered'}</span></div><p class="qtext">${esc(q.q)}</p>${['A','B','C','D'].map(k=>`<label class="option ${selected?(k===q.answer?'right-option':(k===selected?'wrong-option':'')):''}"><input type="radio" name="q${q.n}" value="${k}" ${selected===k?'checked':''} ${(!started||locked||!!selected)?'disabled':''}><span><b>${k}.</b> ${esc(q.opts[k])}</span></label>`).join('')}${feedback}</article>`;
  document.querySelectorAll(`input[name="q${q.n}"]`).forEach(el=>el.addEventListener('change',e=>{answers[q.n]=e.target.value;update();render();}));
- $('prev').disabled=current===0;$('next').disabled=current===questions.length-1;$('status').textContent='Question '+(current+1)+' of '+questions.length;
+ $('prev').disabled=current===0;$('next').disabled=current===questions.length-1;
 }
 function update(){const n=Object.keys(answers).length;$('bar').style.width=(n/questions.length*100)+'%';}
 function tick(){if(ended)return;remaining=Math.max(0,remaining-1);$('timer').textContent=formatTime(remaining);if(remaining<=0)submitTest(true);}
