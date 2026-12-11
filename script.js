@@ -19,6 +19,8 @@ async function openTest(test){
  $('timer').textContent=formatTime(remaining);$('timer').classList.remove('hide');$('progress').classList.remove('hide');$('bar').style.width='0%';
  document.querySelector('.bottom').classList.add('hide');window.scrollTo({top:0,behavior:'auto'});
 }
+window.openTestDirect=async function(test){await openTest(test);$('start').click();};
+
 function showSubjects(){clearInterval(interval);interval=null;questions=[];answers={};current=0;started=false;ended=false;remaining=0;duration=0;activeTest=null;$('subjects').classList.remove('hide');$('catalog').classList.add('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('questions').innerHTML='';$('result').classList.add('hide');$('summary').innerHTML='';$('reviewList').innerHTML='';$('timer').classList.add('hide');$('timer').textContent='00:00';$('progress').classList.add('hide');$('bar').style.width='0%';document.querySelector('.bottom').classList.add('hide');$('reviewTabs').querySelectorAll('button').forEach(b=>{const key=b.dataset.filter;b.textContent=key==='correct'?'✓ Correct':key==='wrong'?'✕ Incorrect':'– Skipped';b.classList.toggle('active',key==='correct');});if(window.showPortalHome){window.showPortalHome();return;}window.scrollTo({top:0,behavior:'auto'});}
 function formatTime(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
 function render(){
