@@ -83,17 +83,12 @@
   if(kind==='category')showCategory(value);
   else if(kind==='subject')showSubject(value);
   else if(kind==='unit'&&value==='reproduction'){
-   state.chapter='Reproduction';
-   const res=await fetch('tests.json?v=20261212-3');
+   const res=await fetch('tests.json?v=20261212-4');
    if(!res.ok)return;
    const tests=await res.json();
-   const folderTests=tests.filter(t=>t.subject==='Class 12 Biology');
-   const escText=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-   const cards=folderTests.map(t=>'<button type="button" class="portal-test portal-file-card" data-action="open-test:'+escText(t.id)+'"><span class="portal-file-icon">📄</span><span class="portal-file-copy"><strong>'+escText(t.title)+'</strong><small>'+Number(t.totalQuestions||0)+' Questions · '+Number(t.durationMinutes||0)+' Minutes</small></span><span class="portal-arrow">↗</span></button>').join('');
-   root.innerHTML=shell('BIOLOGY · REPRODUCTION FOLDER','Reproduction','Choose a practice test to open.','yes')+
-    '<div id="portal-content"><h3 class="portal-section-title">Practice Tests</h3><div class="portal-folder-files">'+(cards||'<div class="portal-empty">Coming Soon</div>')+'</div></div>';
-   showPortal();
-  } else if(kind==='open-test'){
+   const test=tests.find(t=>t.id==='001'&&t.subject==='Class 12 Biology');
+   if(test){root.classList.add('hide');await window.openTestDirect(test);}
+ else if(kind==='open-test'){
    const res=await fetch('tests.json?v=20261212-3');
    if(!res.ok)return;
    const tests=await res.json();
