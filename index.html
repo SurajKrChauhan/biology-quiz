@@ -81,6 +81,13 @@ header.top,main{position:relative;z-index:1}.bottom{position:fixed;z-index:10}
 .biology-card .subject-icon{color:#a9f2cb;background:linear-gradient(145deg,rgba(53,203,139,.22),rgba(67,153,220,.14))}
 .physics-card .subject-icon{color:#a9e6ff}
 .subject-card h3{letter-spacing:-.35px}
+
+/* Answer-state colours: correct is green, selected wrong is red. */
+.option.right-option{border-color:#39bd82!important;background:rgba(35,174,112,.18)!important;color:#c9ffe1!important}
+.option.wrong-option{border-color:#e46b7a!important;background:rgba(220,65,85,.18)!important;color:#ffe0e4!important}
+.question-nav button.answered-correct{border-color:rgba(83,220,157,.75);background:rgba(35,174,112,.18);color:#a9f2c9}
+.question-nav button.answered-wrong{border-color:rgba(255,105,125,.8);background:rgba(220,65,85,.2);color:#ffc0c8}
+.question-nav button.answered-correct.current,.question-nav button.answered-wrong.current{background:linear-gradient(120deg,#267be6,#6555d9);border-color:transparent;color:#fff}
 </style></head>
 <body>
 <header class="top"><div class="wrap">
