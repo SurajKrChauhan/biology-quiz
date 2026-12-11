@@ -39,14 +39,14 @@
  function showHome(){
   state.category=null;state.subject=null;state.chapter=null;
   root.innerHTML=shell('LEARN · PRACTICE · EXCEL','The Mock Test','Choose your learning path and start practising.','')+
-   '<div class="portal-grid">'+Object.entries(categories).map(([name,c])=>buttonCard(name,c.icon,c.desc,'category:'+name,false)).join('')+'</div>';
+   '<div class="portal-grid portal-wide-grid">'+Object.entries(categories).map(([name,c])=>buttonCard(name,c.icon,c.desc,'category:'+name,false)).join('')+'</div>';
   showPortal();
  }
  function showCategory(name){
   state.category=name;state.subject=null;state.chapter=null;
   const c=categories[name];
   root.innerHTML=shell('SELECT A SUBJECT',name,'Choose a subject to explore available tests.','yes')+
-   '<div class="portal-grid">'+c.subjects.map(s=>buttonCard(s.name,s.icon,s.desc,'subject:'+s.name,false)).join('')+'</div>';
+   '<div class="portal-grid '+(name==='Class 12 Board'?'portal-wide-grid':'')+'">'+c.subjects.map(s=>buttonCard(s.name,s.icon,s.desc,'subject:'+s.name,false)).join('')+'</div>';
   showPortal();
  }
  async function showSubject(name){
