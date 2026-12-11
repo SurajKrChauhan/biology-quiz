@@ -45,7 +45,7 @@ main{max-width:900px;margin:24px auto;padding:0 14px 125px}
 .bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(8,14,29,.76);border-top:1px solid rgba(180,205,255,.16);padding:11px 14px;z-index:4;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
 .bottom .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .result{white-space:pre-wrap;line-height:1.6}.hide{display:none}
-.feedback{margin-top:14px;padding:14px;border-radius:13px;line-height:1.6;background:rgba(255,255,255,.06)}.feedback p{margin:7px 0 0}.feedback.correct{background:rgba(35,174,112,.15);border:1px solid rgba(89,220,157,.42);color:#baf7d7}.feedback.wrong{background:rgba(220,65,85,.14);border:1px solid rgba(255,125,140,.4);color:#ffd0d6}
+.feedback{margin-top:14px;padding:14px;border-radius:13px;line-height:1.6;background:rgba(255,255,255,.06)}.feedback p{margin:7px 0 0}.lock-note{font-size:12px;opacity:.85;font-weight:750;margin-top:12px!important;padding-top:9px;border-top:1px solid rgba(255,255,255,.16)}.feedback.correct{background:rgba(35,174,112,.15);border:1px solid rgba(89,220,157,.42);color:#baf7d7}.feedback.wrong{background:rgba(220,65,85,.14);border:1px solid rgba(255,125,140,.4);color:#ffd0d6}
 .right-option{border-color:#39bd82!important;background:rgba(35,174,112,.16)!important}.wrong-option{border-color:#e46b7a!important;background:rgba(220,65,85,.15)!important}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stats div{padding:14px;background:rgba(255,255,255,.07);border:1px solid rgba(210,226,255,.12);border-radius:13px;text-align:center}.stats b{display:block;font-size:22px;color:#fff}.stats span{font-size:12px;color:#a9b8d2}
 .review-item{border-top:1px solid rgba(210,226,255,.15);padding:13px 0;line-height:1.55;color:#eaf1ff}.good{color:#79e7ad}.bad{color:#ff9ca8}.review-list{max-height:none}
@@ -71,4 +71,4 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <section class="panel hide result-page" id="result"><h2>Test submitted</h2><div class="result" id="summary"></div><h3>Answer review</h3><div class="review-tabs" id="reviewTabs"><button type="button" data-filter="correct" class="active">Correct</button><button type="button" data-filter="wrong">Incorrect</button><button type="button" data-filter="skipped">Skipped</button></div><div class="review-list" id="reviewList"></div><button class="btn secondary" id="review">Back to questions</button> <button class="btn secondary" id="home">All Tests</button></section>
 </main>
 <footer class="bottom hide"><div class="wrap"><span class="muted" id="status"></span><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button><button class="btn danger" id="submit">Submit Test</button></div></div></footer>
-<script src="script.js" defer></script></body></html>
+<script src="script.js?v=lock2" defer></script></body></html>
