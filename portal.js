@@ -58,7 +58,7 @@
   let content='';
   content+='<h3 class="portal-section-title">'+(isUG?'Complete Subject Test':'Full Syllabus Test')+'</h3><div class="portal-empty">Coming Soon</div>';
   if(isBio){
-   content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-grid portal-folder-grid">'+buttonCard('Unit VI: Reproduction','📁','3 chapters · 1 combined unit test','unit:reproduction',false)+'</div>';
+   content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-grid portal-folder-grid">'+buttonCard('Reproduction','📁','Combined chapter · 3 topics · 1 test','unit:reproduction',false)+'</div>';
   }else if(isClass12||isNeet){
    content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-empty">Coming Soon</div>';
   }else if(isUG){
@@ -68,10 +68,10 @@
   showPortal();
  }
  function showUnitFolder(){
-  state.chapter='Unit VI: Reproduction';
+  state.chapter='Reproduction';
   const chapterList='<div class="portal-chapter-list">'+biologyChapters.map((ch,i)=>'<div class="portal-chapter-row"><span class="portal-chapter-number">0'+(i+1)+'</span><span>'+ch+'</span></div>').join('')+'</div>';
-  root.innerHTML=shell('BIOLOGY · UNIT FOLDER','Unit VI: Reproduction','Combined practice folder for all three reproduction chapters.','yes')+
-   '<div id="portal-content"><h3 class="portal-section-title">Available Unit Test</h3><div class="portal-test-grid"><button type="button" class="portal-test portal-unit-test" data-action="existing-test" data-test-id="001"><span>001</span><small>Unit VI: Reproduction</small></button></div><h3 class="portal-section-title">Included Chapters</h3>'+chapterList+'</div>';
+  root.innerHTML=shell('CLASS 12 BIOLOGY · COMBINED CHAPTER','Reproduction','Three reproduction chapters combined into one chapter.','yes')+
+   '<div id="portal-content"><h3 class="portal-section-title">Practice Test</h3><div class="portal-test-grid portal-folder-test-grid"><button type="button" class="portal-test portal-unit-test portal-test-file" data-action="existing-test" data-test-id="001"><span>📄</span><small>Unit VI: Reproduction</small></button></div><h3 class="portal-section-title">Topics in this Chapter</h3>'+chapterList+'</div>';
   showPortal();
  }
  function showChapter(index){
