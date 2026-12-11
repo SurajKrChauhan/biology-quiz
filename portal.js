@@ -88,7 +88,7 @@
    const tests=await res.json();
    const test=tests.find(t=>t.id==='001'&&t.subject==='Class 12 Biology');
    if(test){root.classList.add('hide');await window.openTestDirect(test);}
- else if(kind==='open-test'){
+  } else if(kind==='open-test'){
    const res=await fetch('tests.json?v=20261212-3');
    if(!res.ok)return;
    const tests=await res.json();
