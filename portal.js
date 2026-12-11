@@ -59,11 +59,11 @@
   content+='<h3 class="portal-section-title">'+(isUG?'Complete Subject Test':'Full Syllabus Test')+'</h3><div class="portal-empty">Coming Soon</div>';
   if(isBio){
    content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-grid portal-folder-grid">'+
-   buttonCard('Reproduction','📁','Combined chapter · 3 topics · 1 test','unit:reproduction',false)+
-   buttonCard('Genetics and Evolution','📁','Coming Soon','',true)+
-   buttonCard('Biology and Human Welfare','📁','Coming Soon','',true)+
-   buttonCard('Biotechnology and its Applications','📁','Coming Soon','',true)+
-   buttonCard('Ecology and Environment','📁','Coming Soon','',true)+
+   buttonCard('Reproduction','🌸','Combined chapter · 3 topics · 1 test','unit:reproduction',false)+
+   buttonCard('Genetics and Evolution','🧬','Coming Soon','',true)+
+   buttonCard('Biology and Human Welfare','🫀','Coming Soon','',true)+
+   buttonCard('Biotechnology and its Applications','🧫','Coming Soon','',true)+
+   buttonCard('Ecology and Environment','🌿','Coming Soon','',true)+
    '</div>';
   }else if(isClass12||isNeet){
    content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-empty">Coming Soon</div>';
