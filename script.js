@@ -48,5 +48,5 @@ $('start').addEventListener('click',()=>{if(started)return;started=true;$('intro
 $('prev').addEventListener('click',()=>{if(current>0){current--;render();}});
 $('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();}});
 $('submit').addEventListener('click',()=>submitTest(false));
-$('backCatalog').addEventListener('click',showCatalog);$('home').addEventListener('click',showCatalog);
+$('home').addEventListener('click',showCatalog);
 loadCatalog().catch(error=>{$('testList').textContent='Tests load nahi ho paaye. Page refresh karein.';console.error(error);});
