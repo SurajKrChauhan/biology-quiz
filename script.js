@@ -41,7 +41,7 @@ function renderReview(filter){
  $('reviewList').innerHTML=items.length?items.map(q=>{const a=answers[q.n],ok=a===q.answer;return `<section class="review-item"><div class="review-qhead"><span class="review-qnum">Q${q.n}</span><div class="review-qtext">${esc(q.q)}</div></div><div class="review-status ${a?(ok?'good':'bad'):'neutral'}">${a?(ok?'✓ CORRECT':'✕ INCORRECT'):'– SKIPPED'}</div><p class="review-answer">${a?'Your answer: '+a+' — '+esc(q.opts[a]):'Your answer: Not attempted'}</p><p class="review-answer"><strong>Correct answer: ${q.answer}. ${esc(q.correctText)}</strong></p><p class="review-explanation"><strong>Explanation:</strong> ${esc(q.explanation)}</p></section>`;}).join(''):'<div class="review-empty">Is category mein koi question nahi hai.</div>';
 }
 function submitTest(auto=false){
- if(ended)return;if(!auto&&!confirm('Submit your test now?'))return;ended=true;clearInterval(interval);
+ if(ended)return;if(!auto&&!confirm('Submit your test now?'))return;ended=true;clearInterval(interval);$('timer').classList.add('hide');$('progress').classList.add('hide');
  const attempted=Object.keys(answers).length, unanswered=questions.length-attempted;
  const correct=questions.filter(q=>answers[q.n]===q.answer).length, wrong=attempted-correct;
  const pct=(correct/questions.length*100).toFixed(2), accuracy=attempted?(correct/attempted*100).toFixed(2):'0.00';
