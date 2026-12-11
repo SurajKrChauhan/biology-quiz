@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>Biology Mock Tests</title>
+<title>Subject Selection | Mock Tests</title>
 <style>
 :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#eaf1ff;background:#080d1d;color-scheme:dark}
 *{box-sizing:border-box}
@@ -54,6 +54,11 @@ main{max-width:900px;margin:24px auto;padding:0 14px 125px}
 button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 @media(max-width:520px){main{margin:15px auto}.panel,.qcard{padding:15px;border-radius:16px}.qtext{font-size:15px}.timer{font-size:19px}.stats{grid-template-columns:repeat(2,1fr)}.bottom .wrap{align-items:stretch}.bottom .actions{gap:6px}.bottom .actions .btn{min-width:92px;padding:11px 14px;font-size:13px}.bottom #submit{padding:10px 11px;font-size:12px}#status{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.subject-card{min-height:175px;border:1px solid rgba(190,215,255,.2);border-radius:18px;padding:20px;background:linear-gradient(145deg,rgba(43,112,190,.22),rgba(255,255,255,.055));display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 15px 38px rgba(0,0,0,.18)}
+.subject-card h3{font-size:23px;margin:0 0 7px}.subject-card p{color:#a9b8d2;font-size:13px;margin:0;line-height:1.5}.subject-card .btn{margin-top:18px;width:100%}.subject-card.disabled{opacity:.72;background:linear-gradient(145deg,rgba(100,110,130,.15),rgba(255,255,255,.035))}.subject-card.disabled .btn{background:rgba(255,255,255,.08);box-shadow:none;color:#c4cee0;cursor:default}
+@media(max-width:600px){.subject-grid{grid-template-columns:1fr}.subject-card{min-height:130px;padding:17px}.subject-card h3{font-size:21px}}
 </style></head>
 <body>
 <header class="top"><div class="wrap">
@@ -61,7 +66,7 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <div class="progress hide" id="progress"><div class="bar" id="bar"></div></div>
 </div></header>
 <main>
-<section class="panel" id="catalog"><div class="catalog-hero"><div class="catalog-kicker">SMART PRACTICE · CLASS 12</div><h2>Your next Biology challenge starts here.</h2><p>Practice at your own pace, get instant answer feedback, and understand every concept with explanations.</p><div class="catalog-features"><span>✦ Instant feedback</span><span>◷ Timed tests</span><span>✓ Detailed solutions</span></div></div><h2>Choose your test</h2><p class="muted">Select a test below to view its instructions and begin. New tests will appear here automatically.</p><div id="testList">Loading tests...</div></section>
+<section class="panel" id="catalog"><div class="catalog-hero"><div class="catalog-kicker">SMART PRACTICE · CLASS 12</div><h2>Your next Biology challenge starts here.</h2><p>Practice at your own pace, get instant answer feedback, and understand every concept with explanations.</p><div class="catalog-features"><span>✦ Instant feedback</span><span>◷ Timed tests</span><span>✓ Detailed solutions</span></div></div><div class="row"><h2>Choose your test</h2><button class="btn secondary" id="subjectsHome">← Subjects</button></div><p class="muted">Select a test below to view its instructions and begin. New tests will appear here automatically.</p><div id="testList">Loading tests...</div></section>
 <section class="panel hide" id="intro">
 <strong id="testTitle">Mock Test Instructions</strong>
 <ul class="muted"><li>Select one option (A, B, C or D) for each question.</li><li>You will immediately see whether your answer is correct or incorrect, with the explanation below the question.</li><li>Complete all questions and press Submit Test to see your score, percentage, accuracy and answer review.</li><li id="timeInstruction">Time limit is shown for this test.</li></ul>
