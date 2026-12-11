@@ -1,7 +1,7 @@
 let questions=[], answers={}, current=0, started=false, ended=false, remaining=0, duration=0, interval=null, activeTest=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function showCatalog(){clearInterval(interval);$('subjects').classList.add('hide');$('catalog').classList.remove('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('result').classList.add('hide');document.querySelector('.bottom').classList.add('hide');$('timer').classList.add('hide');$('progress').classList.add('hide');window.scrollTo(0,0);}
+function showCatalog(){clearInterval(interval);$('subjects').classList.add('hide');$('catalog').classList.remove('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('questions').innerHTML='';$('result').classList.add('hide');$('summary').innerHTML='';$('reviewList').innerHTML='';document.querySelector('.bottom').classList.add('hide');$('timer').classList.add('hide');$('progress').classList.add('hide');window.scrollTo(0,0);}
 async function loadCatalog(){
  const response=await fetch('tests.json?v=20261211-3'); if(!response.ok) throw new Error('Test list unavailable');
  const tests=await response.json();
@@ -9,16 +9,17 @@ async function loadCatalog(){
  $('testList').querySelectorAll('[data-test]').forEach(b=>b.addEventListener('click',()=>openTest(tests.find(t=>t.id===b.dataset.test))));
 }
 async function openTest(test){
- if(!test)return; activeTest=test;
+ if(!test)return; activeTest=test;clearInterval(interval);interval=null;
  const r=await fetch(test.questionsFile+'?v=20261211-3'); if(!r.ok) throw new Error('Question file not found');
- questions=await r.json(); answers={};current=0;started=false;ended=false;duration=Number(test.durationMinutes||60)*60;remaining=duration;
- $('catalog').classList.add('hide');$('intro').classList.remove('hide');$('questions').classList.remove('hide');$('result').classList.add('hide');
+ questions=await r.json();answers={};current=0;started=false;ended=false;duration=Number(test.durationMinutes||60)*60;remaining=duration;
+ $('catalog').classList.add('hide');$('intro').classList.remove('hide');$('questions').classList.add('hide');$('questions').innerHTML='';$('result').classList.add('hide');$('summary').innerHTML='';$('reviewList').innerHTML='';
+ $('reviewTabs').querySelectorAll('button').forEach(b=>{const key=b.dataset.filter;b.textContent=key==='correct'?'✓ Correct':key==='wrong'?'✕ Incorrect':'– Skipped';b.classList.toggle('active',key==='correct');});
  $('testTitle').textContent='TEST '+test.id+' — '+test.title;
  $('timeInstruction').textContent='Time limit: '+test.durationMinutes+' minutes.';
  $('timer').textContent=formatTime(remaining);$('timer').classList.remove('hide');$('progress').classList.remove('hide');$('bar').style.width='0%';
- document.querySelector('.bottom').classList.add('hide');
+ document.querySelector('.bottom').classList.add('hide');window.scrollTo({top:0,behavior:'auto'});
 }
-function showSubjects(){$('subjects').classList.remove('hide');$('catalog').classList.add('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('result').classList.add('hide');document.querySelector('.bottom').classList.add('hide');$('timer').classList.add('hide');$('progress').classList.add('hide');window.scrollTo({top:0,behavior:'auto'});}
+function showSubjects(){clearInterval(interval);interval=null;questions=[];answers={};current=0;started=false;ended=false;remaining=0;duration=0;activeTest=null;$('subjects').classList.remove('hide');$('catalog').classList.add('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('questions').innerHTML='';$('result').classList.add('hide');$('summary').innerHTML='';$('reviewList').innerHTML='';$('timer').classList.add('hide');$('timer').textContent='00:00';$('progress').classList.add('hide');$('bar').style.width='0%';document.querySelector('.bottom').classList.add('hide');$('reviewTabs').querySelectorAll('button').forEach(b=>{const key=b.dataset.filter;b.textContent=key==='correct'?'✓ Correct':key==='wrong'?'✕ Incorrect':'– Skipped';b.classList.toggle('active',key==='correct');});window.scrollTo({top:0,behavior:'auto'});}
 function formatTime(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
 function render(){
  const q=questions[current], selected=answers[q.n], locked=ended;
@@ -54,7 +55,7 @@ function submitTest(auto=false){
 }
 $('openBiology').addEventListener('click',showCatalog);
 $('subjectsHome').addEventListener('click',showSubjects);
-$('start').addEventListener('click',()=>{if(started)return;started=true;$('intro').classList.add('hide');document.querySelector('.bottom').classList.remove('hide');interval=setInterval(tick,1000);render();});
+$('start').addEventListener('click',()=>{if(started||!questions.length)return;started=true;$('intro').classList.add('hide');$('questions').classList.remove('hide');document.querySelector('.bottom').classList.remove('hide');interval=setInterval(tick,1000);render();});
 $('prev').addEventListener('click',()=>{if(current>0){current--;render();}});
 $('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();}});
 $('submit').addEventListener('click',()=>submitTest(false));
