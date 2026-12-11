@@ -192,10 +192,10 @@ header.top,main{position:relative;z-index:1}.bottom{position:fixed;z-index:10}
 }
 
 /* Tiny hidden phrase with a soft water-ripple shimmer. */
-.secret-watermark{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;contain:strict}
-.secret-watermark span{position:absolute;display:block;white-space:nowrap;font:500 7px/1 Georgia,serif;letter-spacing:1.15px;color:rgba(145,190,225,.085);opacity:.52;text-shadow:0 0 5px rgba(120,190,235,.08);animation:waterDrift 13s ease-in-out infinite alternate}
-.secret-watermark span:nth-child(3n){font-size:8px;color:rgba(155,180,235,.075);animation-duration:17s}
-.secret-watermark span:nth-child(4n){font-size:6px;letter-spacing:1.4px;animation-duration:19s}
+.secret-watermark{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;contain:strict;mix-blend-mode:screen}
+.secret-watermark span{position:absolute;display:block;white-space:nowrap;font:500 7px/1 Georgia,serif;letter-spacing:1.15px;color:rgba(165,205,240,.15);opacity:.72;text-shadow:0 0 7px rgba(120,190,235,.15);animation:waterDrift 13s ease-in-out infinite alternate}
+.secret-watermark span:nth-child(3n){font-size:8px;color:rgba(175,195,245,.13);animation-duration:17s}
+.secret-watermark span:nth-child(4n){font-size:6px;letter-spacing:1.4px;color:rgba(165,215,235,.14);animation-duration:19s}
 .secret-watermark span:nth-child(1){left:9%;top:7%;animation-delay:-0s}
 .secret-watermark span:nth-child(2){left:46%;top:60%;animation-delay:-1.7s}
 .secret-watermark span:nth-child(3){left:83%;top:17%;animation-delay:-3.4s}
@@ -221,7 +221,7 @@ header.top,main{position:relative;z-index:1}.bottom{position:fixed;z-index:10}
 .secret-watermark span:nth-child(23){left:71%;top:21%;animation-delay:-3.3999999999999986s}
 .secret-watermark span:nth-child(24){left:14%;top:74%;animation-delay:-5.100000000000001s}
 @keyframes waterDrift{0%{transform:translate3d(0,0,0) scale(.96);filter:blur(.35px);opacity:.28}50%{opacity:.62}100%{transform:translate3d(5px,-7px,0) scale(1.04);filter:blur(.7px);opacity:.38}}
-header.top,main{position:relative;z-index:1}.bottom{z-index:10}
+header.top{position:sticky;z-index:5}main{position:relative;z-index:auto}.bottom{z-index:10}
 @media(prefers-reduced-motion:reduce){.secret-watermark span{animation:none}}
 </style><link rel="stylesheet" href="portal.css?v=20261212-15"/></head>
 <body>
