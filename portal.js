@@ -78,9 +78,11 @@
  root.addEventListener('click',async e=>{
   const b=e.target.closest('[data-action]');if(!b)return;
   const a=b.dataset.action;
-  if(a==='category')showCategory(a.slice(9));
-  else if(a==='subject')showSubject(b.querySelector('h3')?.textContent||'');
-  else if(a==='chapter')showChapter(Number(a.split(':')[1]));
+  const [kind,...parts]=a.split(':');
+  const value=parts.join(':');
+  if(kind==='category')showCategory(value);
+  else if(kind==='subject')showSubject(value);
+  else if(kind==='chapter')showChapter(Number(value));
   else if(a==='back'){
    if(state.chapter!==null)showSubject(state.subject);
    else if(state.subject!==null)showCategory(state.category);
