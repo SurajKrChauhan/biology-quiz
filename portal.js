@@ -69,8 +69,14 @@
  }
  function showReproductionFolder(){
   state.chapter='Reproduction';
-  root.innerHTML=shell('FOLDER · REPRODUCTION','Reproduction','Choose a PYQ test to begin.','yes')+
-   '<div id="portal-content"><div class="portal-test-grid portal-folder-test-grid"><button type="button" class="portal-test portal-test-file" data-action="open-test:001"><span aria-hidden="true">📄</span><div><h3>Unit VI: Reproduction</h3><p>155 Objective Questions · 90 Minutes</p></div><span class="portal-arrow" aria-hidden="true">Open test →</span></button></div></div>';
+  root.innerHTML=shell('BIOLOGY · CHAPTER FOLDERS','Reproduction','Reproduction test is available. Other units are coming soon.','yes')+
+   '<div id="portal-content"><div class="portal-test-grid portal-folder-test-grid"><button type="button" class="portal-test portal-test-file" data-action="open-test:001"><span aria-hidden="true">📄</span><div><h3>Unit VI: Reproduction ✓</h3><p>155 Objective Questions · 90 Minutes</p></div><span class="portal-arrow" aria-hidden="true">Open test →</span></button></div>'+
+   '<h3 class="portal-section-title">More Biology Folders</h3><div class="portal-grid portal-folder-grid">'+
+   buttonCard('Genetics and Evolution','📁','Coming Soon','',true)+
+   buttonCard('Biology and Human Welfare','📁','Coming Soon','',true)+
+   buttonCard('Biotechnology and its Applications','📁','Coming Soon','',true)+
+   buttonCard('Ecology and Environment','📁','Coming Soon','',true)+
+   '</div></div>';
   showPortal();
  }
  function showChapter(index){
