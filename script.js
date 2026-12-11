@@ -42,11 +42,11 @@ function submitTest(auto=false){
  renderReview('correct');
  $('reviewTabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{renderReview(b.dataset.filter);$('reviewTabs').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));});
  $('intro').classList.add('hide');$('questions').classList.add('hide');document.querySelector('.bottom').classList.add('hide');
- $('result').scrollIntoView({behavior:'smooth'});
+ 
 }
-$('start').addEventListener('click',()=>{if(started)return;started=true;$('intro').classList.add('hide');document.querySelector('.bottom').classList.remove('hide');interval=setInterval(tick,1000);render();$('questions').scrollIntoView({behavior:'smooth',block:'start'});});
+$('start').addEventListener('click',()=>{if(started)return;started=true;$('intro').classList.add('hide');document.querySelector('.bottom').classList.remove('hide');interval=setInterval(tick,1000);render();});
 $('prev').addEventListener('click',()=>{if(current>0){current--;render();$('questions').scrollIntoView({behavior:'smooth',block:'start'});}});
-$('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();window.scrollTo(0,0);}});
+$('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();}});
 $('submit').addEventListener('click',()=>submitTest(false));
 $('review').addEventListener('click',()=>{$('result').classList.add('hide');$('questions').classList.remove('hide');document.querySelector('.bottom').classList.remove('hide');current=0;render();window.scrollTo(0,0);});
 $('backCatalog').addEventListener('click',showCatalog);$('home').addEventListener('click',showCatalog);
