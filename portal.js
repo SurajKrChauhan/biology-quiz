@@ -6,14 +6,14 @@
  const state={category:null,subject:null,chapter:null,tests:[]};
  const categories={
   "Class 12 Board":{icon:"🎓",desc:"Board examination practice",subjects:[
+   {name:"Biology",icon:"🧬",desc:"Chapter-wise practice"},
    {name:"Physics",icon:"⚛️",desc:"Chapter-wise practice"},
-   {name:"Chemistry",icon:"⚗️",desc:"Chapter-wise practice"},
-   {name:"Biology",icon:"🧬",desc:"Chapter-wise practice"}
+   {name:"Chemistry",icon:"⚗️",desc:"Chapter-wise practice"}
   ]},
   "NEET":{icon:"🩺",desc:"Medical entrance preparation",subjects:[
+   {name:"Biology",icon:"🧬",desc:"Chapter-wise practice"},
    {name:"Physics",icon:"⚛️",desc:"Chapter-wise practice"},
-   {name:"Chemistry",icon:"⚗️",desc:"Chapter-wise practice"},
-   {name:"Biology",icon:"🧬",desc:"Chapter-wise practice"}
+   {name:"Chemistry",icon:"⚗️",desc:"Chapter-wise practice"}
   ]},
   "UG":{icon:"🏛️",desc:"Undergraduate entrance preparation",subjects:[
    {name:"Polity",icon:"🏛️",desc:"Topic-wise practice"},
@@ -46,7 +46,7 @@
   state.category=name;state.subject=null;state.chapter=null;
   const c=categories[name];
   root.innerHTML=shell('SELECT A SUBJECT',name,'Choose a subject to explore available tests.','yes')+
-   '<div class="portal-grid '+(name==='Class 12 Board'?'portal-wide-grid':'')+'">'+c.subjects.map(s=>buttonCard(s.name,s.icon,s.desc,'subject:'+s.name,false)).join('')+'</div>';
+   '<div class="portal-grid '+(name==='Class 12 Board'||name==='NEET'?'portal-wide-grid':'')+'">'+c.subjects.map(s=>buttonCard(s.name,s.icon,s.desc,'subject:'+s.name,false)).join('')+'</div>';
   showPortal();
  }
  async function showSubject(name){
