@@ -59,3 +59,12 @@
 .portal-test-file span{font-size:25px;line-height:1}
 .portal-test-file small{font-size:15px;font-weight:750;color:#eaf2ff;letter-spacing:0}
 @media(max-width:620px){.portal-folder-test-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Reproduction folder: expandable test-file library. */
+.portal-folder-files{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;max-width:680px}
+.portal-file-card{width:100%;min-height:82px;display:flex;align-items:center;justify-content:flex-start;gap:14px;padding:16px 18px;text-align:left}
+.portal-file-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:14px;background:rgba(85,157,255,.16);font-size:24px}
+.portal-file-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}
+.portal-file-copy strong{font-size:16px;line-height:1.35;color:#f4f7ff}
+.portal-file-copy small{font-size:12px;color:#b7c8e3;letter-spacing:0}
+.portal-file-card .portal-arrow{margin-left:auto}
