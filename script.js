@@ -1,41 +1,53 @@
-fetch('questions.json').then(response => {
- if (!response.ok) throw new Error('Could not load questions.json');
- return response.json();
-}).then(questions => {
-const answers = {};
-let current=0, started=false, ended=false, remaining=90*60, interval=null;
+let questions=[], answers={}, current=0, started=false, ended=false, remaining=0, duration=0, interval=null, activeTest=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function showCatalog(){clearInterval(interval);$('catalog').classList.remove('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('result').classList.add('hide');document.querySelector('.bottom').classList.add('hide');$('timer').classList.add('hide');$('progress').classList.add('hide');window.scrollTo(0,0);}
+async function loadCatalog(){
+ const response=await fetch('tests.json'); if(!response.ok) throw new Error('Test list unavailable');
+ const tests=await response.json();
+ $('testList').innerHTML=tests.map(t=>`<article class="qcard"><div class="row"><div><div class="muted">TEST ${esc(t.id)}</div><h3>${esc(t.title)}</h3><div class="muted">${esc(t.subject)} · ${t.totalQuestions} Questions · ${t.durationMinutes} Minutes</div><p class="muted">${esc(t.description||'Practice test')}</p></div><button class="btn" data-test="${esc(t.id)}">Open Test</button></div></article>`).join('') || '<p class="muted">Abhi koi test upload nahi hua.</p>';
+ $('testList').querySelectorAll('[data-test]').forEach(b=>b.addEventListener('click',()=>openTest(tests.find(t=>t.id===b.dataset.test))));
+}
+async function openTest(test){
+ if(!test)return; activeTest=test;
+ const r=await fetch(test.questionsFile); if(!r.ok) throw new Error('Question file not found');
+ questions=await r.json(); answers={};current=0;started=false;ended=false;duration=Number(test.durationMinutes||60)*60;remaining=duration;
+ $('catalog').classList.add('hide');$('intro').classList.remove('hide');$('questions').classList.remove('hide');$('result').classList.add('hide');
+ $('testTitle').textContent='TEST '+test.id+' — '+test.title;
+ $('timeInstruction').textContent='Time limit: '+test.durationMinutes+' minutes.';
+ $('timer').textContent=formatTime(remaining);$('timer').classList.remove('hide');$('progress').classList.remove('hide');$('bar').style.width='0%';
+ document.querySelector('.bottom').classList.add('hide');$('intro').scrollIntoView({behavior:'smooth'});
+}
+function formatTime(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
 function render(){
  const q=questions[current], selected=answers[q.n], locked=ended;
  const feedback=selected?`<div class="feedback ${selected===q.answer?'correct':'wrong'}"><strong>${selected===q.answer?'✓ Correct!':'✗ Incorrect'}</strong><p>Your answer: ${selected}. ${esc(q.opts[selected])}</p><p><strong>Correct answer: ${q.answer}. ${esc(q.correctText)}</strong></p><p>${esc(q.explanation)}</p></div>`:'';
- $("questions").innerHTML=`<article class="qcard"><div class="qhead"><strong>Question ${q.n} / 155</strong><span class="muted">${selected?'Answered':'Not answered'}</span></div><p class="qtext">${esc(q.q)}</p>${["A","B","C","D"].map(k=>`<label class="option ${selected?(k===q.answer?'right-option':(k===selected?'wrong-option':'')):''}"><input type="radio" name="q${q.n}" value="${k}" ${selected===k?'checked':''} ${(!started||locked)?'disabled':''}><span><b>${k}.</b> ${esc(q.opts[k])}</span></label>`).join('')}${feedback}</article>`;
+ $('questions').innerHTML=`<article class="qcard"><div class="qhead"><strong>Question ${q.n} / ${questions.length}</strong><span class="muted">${selected?'Answered':'Not answered'}</span></div><p class="qtext">${esc(q.q)}</p>${['A','B','C','D'].map(k=>`<label class="option ${selected?(k===q.answer?'right-option':(k===selected?'wrong-option':'')):''}"><input type="radio" name="q${q.n}" value="${k}" ${selected===k?'checked':''} ${(!started||locked)?'disabled':''}><span><b>${k}.</b> ${esc(q.opts[k])}</span></label>`).join('')}${feedback}</article>`;
  document.querySelectorAll(`input[name="q${q.n}"]`).forEach(el=>el.addEventListener('change',e=>{answers[q.n]=e.target.value;update();render();}));
- $("prev").disabled=current===0;$("next").disabled=current===154;$("status").textContent="";
+ $('prev').disabled=current===0;$('next').disabled=current===questions.length-1;$('status').textContent='Question '+(current+1)+' of '+questions.length;
 }
-function update(){const n=Object.keys(answers).length;$("bar").style.width=(n/155*100)+'%';}
-function tick(){if(ended)return;remaining=Math.max(0,remaining-1);$("timer").textContent=String(Math.floor(remaining/60)).padStart(2,'0')+':'+String(remaining%60).padStart(2,'0');if(remaining<=0)submitTest(true);}
+function update(){const n=Object.keys(answers).length;$('bar').style.width=(n/questions.length*100)+'%';}
+function tick(){if(ended)return;remaining=Math.max(0,remaining-1);$('timer').textContent=formatTime(remaining);if(remaining<=0)submitTest(true);}
 function renderReview(filter){
- const items=questions.filter(q=>{const a=answers[q.n];return filter==="correct"?a===q.answer:filter==="wrong"?!!a&&a!==q.answer:!a;});
- $("reviewList").innerHTML=items.length?items.map(q=>{const a=answers[q.n],ok=a===q.answer;return "<section class=\"review-item\"><b>Q"+q.n+". "+esc(q.q)+"</b><p class=\""+(a?(ok?"good":"bad"):"bad")+"\">"+(a?(ok?"✓ Correct":"✗ Incorrect")+" · Your answer: "+a+" — "+esc(q.opts[a]):"Skipped · Not attempted")+"</p><p><strong>Correct answer: "+q.answer+". "+esc(q.correctText)+"</strong></p><p><strong>Explanation:</strong> "+esc(q.explanation)+"</p></section>";}).join(""):"<div class=\"review-empty\">Is category mein koi question nahi hai.</div>";
+ const items=questions.filter(q=>{const a=answers[q.n];return filter==='correct'?a===q.answer:filter==='wrong'?!!a&&a!==q.answer:!a;});
+ $('reviewList').innerHTML=items.length?items.map(q=>{const a=answers[q.n],ok=a===q.answer;return `<section class="review-item"><b>Q${q.n}. ${esc(q.q)}</b><p class="${a?(ok?'good':'bad'):'bad'}">${a?(ok?'✓ Correct':'✗ Incorrect')+' · Your answer: '+a+' — '+esc(q.opts[a]):'Skipped · Not attempted'}</p><p><strong>Correct answer: ${q.answer}. ${esc(q.correctText)}</strong></p><p><strong>Explanation:</strong> ${esc(q.explanation)}</p></section>`;}).join(''):'<div class="review-empty">Is category mein koi question nahi hai.</div>';
 }
 function submitTest(auto=false){
  if(ended)return;if(!auto&&!confirm('Submit your test now?'))return;ended=true;clearInterval(interval);
- const attempted=Object.keys(answers).length, unanswered=155-attempted;
+ const attempted=Object.keys(answers).length, unanswered=questions.length-attempted;
  const correct=questions.filter(q=>answers[q.n]===q.answer).length, wrong=attempted-correct;
- const pct=(correct/155*100).toFixed(2), accuracy=attempted?(correct/attempted*100).toFixed(2):'0.00';
- $("result").classList.remove('hide');
- $("summary").innerHTML=`<div class="stats"><div><b>${correct}/155</b><span>Correct</span></div><div><b>${wrong}</b><span>Incorrect</span></div><div><b>${unanswered}</b><span>Skipped</span></div><div><b>${pct}%</b><span>Score percentage</span></div><div><b>${accuracy}%</b><span>Accuracy (attempted)</span></div><div><b>${attempted}/155</b><span>Attempted</span></div></div><p><strong>Time remaining:</strong> ${$("timer").textContent}</p>`;
- renderReview("correct");
- $("reviewTabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{renderReview(b.dataset.filter);$("reviewTabs").querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));});
- $("intro").classList.add("hide");$("questions").classList.add("hide");document.querySelector(".bottom").classList.add("hide");
- $("submit").disabled=true;$("next").disabled=true;$("prev").disabled=true;$("status").textContent=auto?'Time is up — test auto-submitted':'Test submitted';render();$("result").scrollIntoView({behavior:'smooth'});
+ const pct=(correct/questions.length*100).toFixed(2), accuracy=attempted?(correct/attempted*100).toFixed(2):'0.00';
+ $('result').classList.remove('hide');
+ $('summary').innerHTML=`<div class="stats"><div><b>${correct}/${questions.length}</b><span>Correct</span></div><div><b>${wrong}</b><span>Incorrect</span></div><div><b>${unanswered}</b><span>Skipped</span></div><div><b>${pct}%</b><span>Score percentage</span></div><div><b>${accuracy}%</b><span>Accuracy (attempted)</span></div><div><b>${attempted}/${questions.length}</b><span>Attempted</span></div></div><p><strong>Time remaining:</strong> ${$('timer').textContent}</p>`;
+ renderReview('correct');
+ $('reviewTabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{renderReview(b.dataset.filter);$('reviewTabs').querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===b));});
+ $('intro').classList.add('hide');$('questions').classList.add('hide');document.querySelector('.bottom').classList.add('hide');
+ $('result').scrollIntoView({behavior:'smooth'});
 }
-$("start").addEventListener('click',()=>{if(started)return;started=true;$("intro").classList.add('hide');interval=setInterval(tick,1000);render();document.getElementById('questions').scrollIntoView({behavior:'smooth',block:'start'});});
-$("prev").addEventListener('click',()=>{if(current>0){current--;render();$("questions").scrollIntoView({behavior:"smooth",block:"start"})}});
-$("next").addEventListener('click',()=>{if(current<154){current++;render();window.scrollTo(0,0)}});
-$("submit").addEventListener('click',()=>submitTest(false));
-$("review").addEventListener('click',()=>{$("result").classList.add('hide');$("questions").classList.remove('hide');document.querySelector(".bottom").classList.remove('hide');current=0;render();window.scrollTo(0,0)});
-update();
-
-}).catch(error => { const area=document.getElementById('questions'); if(area) area.textContent='Questions load nahi ho paaye. Page refresh karein.'; console.error(error); });
+$('start').addEventListener('click',()=>{if(started)return;started=true;$('intro').classList.add('hide');document.querySelector('.bottom').classList.remove('hide');interval=setInterval(tick,1000);render();$('questions').scrollIntoView({behavior:'smooth',block:'start'});});
+$('prev').addEventListener('click',()=>{if(current>0){current--;render();$('questions').scrollIntoView({behavior:'smooth',block:'start'});}});
+$('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();window.scrollTo(0,0);}});
+$('submit').addEventListener('click',()=>submitTest(false));
+$('review').addEventListener('click',()=>{$('result').classList.add('hide');$('questions').classList.remove('hide');document.querySelector('.bottom').classList.remove('hide');current=0;render();window.scrollTo(0,0);});
+$('backCatalog').addEventListener('click',showCatalog);$('home').addEventListener('click',showCatalog);
+loadCatalog().catch(error=>{$('testList').textContent='Tests load nahi ho paaye. Page refresh karein.';console.error(error);});
