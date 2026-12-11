@@ -48,6 +48,5 @@ $('start').addEventListener('click',()=>{if(started)return;started=true;$('intro
 $('prev').addEventListener('click',()=>{if(current>0){current--;render();}});
 $('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();}});
 $('submit').addEventListener('click',()=>submitTest(false));
-$('review').addEventListener('click',()=>{$('result').classList.add('hide');$('questions').classList.remove('hide');document.querySelector('.bottom').classList.remove('hide');current=0;render();});
 $('backCatalog').addEventListener('click',showCatalog);$('home').addEventListener('click',showCatalog);
 loadCatalog().catch(error=>{$('testList').textContent='Tests load nahi ho paaye. Page refresh karein.';console.error(error);});
