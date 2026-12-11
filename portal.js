@@ -70,7 +70,7 @@
  function showReproductionFolder(){
   state.chapter='Reproduction';
   root.innerHTML=shell('FOLDER · REPRODUCTION','Reproduction','Choose a PYQ test to begin.','yes')+
-   '<div id="portal-content"><div class="portal-test-grid"><button type="button" class="portal-test" data-action="open-test:001"><span class="portal-icon" aria-hidden="true">📄</span><h3>Unit VI: Reproduction</h3><p>155 Objective Questions · 90 Minutes</p><span class="portal-arrow" aria-hidden="true">Open test →</span></button></div></div>';
+   '<div id="portal-content"><div class="portal-test-grid portal-folder-test-grid"><button type="button" class="portal-test portal-test-file" data-action="open-test:001"><span aria-hidden="true">📄</span><div><h3>Unit VI: Reproduction</h3><p>155 Objective Questions · 90 Minutes</p></div><span class="portal-arrow" aria-hidden="true">Open test →</span></button></div></div>';
   showPortal();
  }
  function showChapter(index){
