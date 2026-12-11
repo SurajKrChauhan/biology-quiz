@@ -68,3 +68,11 @@
 .portal-file-copy strong{font-size:16px;line-height:1.35;color:#f4f7ff}
 .portal-file-copy small{font-size:12px;color:#b7c8e3;letter-spacing:0}
 .portal-file-card .portal-arrow{margin-left:auto}
+
+/* Keep the Reproduction test-file tile compact and centered. */
+.portal-folder-test-grid{grid-template-columns:minmax(0,420px);max-width:420px;margin:16px auto 0;}
+.portal-test-file{width:100%;min-height:82px;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding:14px 16px;text-align:left;letter-spacing:0;}
+.portal-test-file h3{font-size:16px;line-height:1.35;margin:0;color:#f4f7ff;}
+.portal-test-file p{font-size:12px;line-height:1.4;margin:3px 0 0;color:#b9c9e3;font-weight:600;}
+.portal-test-file .portal-arrow{margin-left:auto;white-space:nowrap;font-size:13px;}
+@media(max-width:480px){.portal-folder-test-grid{grid-template-columns:minmax(0,1fr);max-width:100%;}}
