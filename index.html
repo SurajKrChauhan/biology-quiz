@@ -43,7 +43,7 @@ main{max-width:900px;margin:24px auto;padding:0 14px 125px}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 12px 26px rgba(39,103,218,.34)}
 .btn:active{transform:translateY(0) scale(.98)}.btn.secondary{background:rgba(255,255,255,.09);color:#e8efff;border-color:rgba(210,226,255,.2);box-shadow:none}.btn.danger{background:linear-gradient(110deg,#d34b65,#a82c53)}
 .bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(8,14,29,.76);border-top:1px solid rgba(180,205,255,.16);padding:11px 14px;z-index:4;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
-.bottom .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:nowrap}.bottom .actions{display:flex;flex-wrap:nowrap;gap:8px;flex:0 0 auto}.bottom .actions .btn{min-width:92px;min-height:44px;padding:11px 16px;font-size:14px;white-space:nowrap}.bottom #submit{flex:0 0 auto;white-space:nowrap}
+.bottom .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:nowrap}.bottom .actions{display:flex;flex-wrap:nowrap;gap:12px;flex:0 0 auto}.bottom .actions .btn{width:108px;min-width:108px;min-height:44px;padding:11px 12px;font-size:14px;white-space:nowrap;text-align:center}.bottom #submit{flex:0 0 auto;white-space:nowrap}
 .result{white-space:pre-wrap;line-height:1.6}.hide{display:none}
 .feedback{margin-top:14px;padding:14px;border-radius:13px;line-height:1.6;background:rgba(255,255,255,.06)}.feedback p{margin:7px 0 0}.lock-note{font-size:12px;opacity:.85;font-weight:750;margin-top:12px!important;padding-top:9px;border-top:1px solid rgba(255,255,255,.16)}.feedback.correct{background:rgba(35,174,112,.15);border:1px solid rgba(89,220,157,.42);color:#baf7d7}.feedback.wrong{background:rgba(220,65,85,.14);border:1px solid rgba(255,125,140,.4);color:#ffd0d6}
 .right-option{border-color:#39bd82!important;background:rgba(35,174,112,.16)!important}.wrong-option{border-color:#e46b7a!important;background:rgba(220,65,85,.15)!important}
@@ -52,7 +52,7 @@ main{max-width:900px;margin:24px auto;padding:0 14px 125px}
 .review-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.review-tabs button{border:1px solid rgba(210,226,255,.18);border-radius:10px;background:rgba(255,255,255,.07);color:#dce8ff;padding:9px 13px;font-weight:700;cursor:pointer}.review-tabs button.active{background:linear-gradient(110deg,#267be6,#6555d9);color:white;border-color:transparent}
 .review-empty{padding:16px;background:rgba(255,255,255,.06);border-radius:10px;color:#a9b8d2}
 button:disabled{opacity:.4;cursor:not-allowed;transform:none}
-@media(max-width:520px){main{margin:15px auto}.panel,.qcard{padding:15px;border-radius:16px}.qtext{font-size:15px}.timer{font-size:19px}.stats{grid-template-columns:repeat(2,1fr)}.bottom .wrap{align-items:center;gap:6px}.bottom .actions{gap:5px}.bottom .actions .btn{min-width:0;padding:10px 9px;font-size:12px}.bottom #submit{padding:10px 9px;font-size:12px}}
+@media(max-width:520px){main{margin:15px auto}.panel,.qcard{padding:15px;border-radius:16px}.qtext{font-size:15px}.timer{font-size:19px}.stats{grid-template-columns:repeat(2,1fr)}.bottom .wrap{align-items:center;gap:6px}.bottom .actions{gap:9px}.bottom .actions .btn{width:94px;min-width:94px;padding:10px 8px;font-size:12px}.bottom #submit{padding:10px 9px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
@@ -84,4 +84,4 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <section class="panel hide result-page" id="result"><h2>Test submitted</h2><div class="result" id="summary"></div><h3>Answer review</h3><div class="review-tabs" id="reviewTabs"><button type="button" data-filter="correct" class="active">Correct</button><button type="button" data-filter="wrong">Incorrect</button><button type="button" data-filter="skipped">Skipped</button></div><div class="review-list" id="reviewList"></div><button class="btn secondary" id="home">Home</button></section>
 </main>
 <footer class="bottom hide"><div class="wrap"><button class="btn danger" id="submit">Submit Test</button><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button></div></div></footer>
-<script src="script.js?v=20261211-6" defer></script></body></html>
+<script src="script.js?v=20261211-7" defer></script></body></html>
