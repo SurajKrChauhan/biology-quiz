@@ -190,8 +190,42 @@ header.top,main{position:relative;z-index:1}.bottom{position:fixed;z-index:10}
  .review-explanation{padding:14px 13px!important;font-size:14px!important;line-height:1.75!important}
  .review-explanation p{font-size:14px!important;line-height:1.75!important}
 }
+
+/* Tiny hidden phrase with a soft water-ripple shimmer. */
+.secret-watermark{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;contain:strict}
+.secret-watermark span{position:absolute;display:block;white-space:nowrap;font:500 7px/1 Georgia,serif;letter-spacing:1.15px;color:rgba(145,190,225,.085);opacity:.52;text-shadow:0 0 5px rgba(120,190,235,.08);animation:waterDrift 13s ease-in-out infinite alternate}
+.secret-watermark span:nth-child(3n){font-size:8px;color:rgba(155,180,235,.075);animation-duration:17s}
+.secret-watermark span:nth-child(4n){font-size:6px;letter-spacing:1.4px;animation-duration:19s}
+.secret-watermark span:nth-child(1){left:9%;top:7%;animation-delay:-0s}
+.secret-watermark span:nth-child(2){left:46%;top:60%;animation-delay:-1.7s}
+.secret-watermark span:nth-child(3){left:83%;top:17%;animation-delay:-3.4s}
+.secret-watermark span:nth-child(4){left:26%;top:70%;animation-delay:-5.1s}
+.secret-watermark span:nth-child(5){left:63%;top:27%;animation-delay:-6.8s}
+.secret-watermark span:nth-child(6){left:6%;top:80%;animation-delay:-8.5s}
+.secret-watermark span:nth-child(7){left:43%;top:37%;animation-delay:-10.2s}
+.secret-watermark span:nth-child(8){left:80%;top:90%;animation-delay:-11.9s}
+.secret-watermark span:nth-child(9){left:23%;top:47%;animation-delay:-13.6s}
+.secret-watermark span:nth-child(10){left:60%;top:4%;animation-delay:-15.299999999999999s}
+.secret-watermark span:nth-child(11){left:3%;top:57%;animation-delay:-0s}
+.secret-watermark span:nth-child(12){left:40%;top:14%;animation-delay:-1.6999999999999993s}
+.secret-watermark span:nth-child(13){left:77%;top:67%;animation-delay:-3.3999999999999986s}
+.secret-watermark span:nth-child(14){left:20%;top:24%;animation-delay:-5.099999999999998s}
+.secret-watermark span:nth-child(15){left:57%;top:77%;animation-delay:-6.800000000000001s}
+.secret-watermark span:nth-child(16){left:0%;top:34%;animation-delay:-8.5s}
+.secret-watermark span:nth-child(17){left:37%;top:87%;animation-delay:-10.2s}
+.secret-watermark span:nth-child(18){left:74%;top:44%;animation-delay:-11.899999999999999s}
+.secret-watermark span:nth-child(19){left:17%;top:1%;animation-delay:-13.599999999999998s}
+.secret-watermark span:nth-child(20){left:54%;top:54%;animation-delay:-15.299999999999997s}
+.secret-watermark span:nth-child(21){left:91%;top:11%;animation-delay:-0s}
+.secret-watermark span:nth-child(22){left:34%;top:64%;animation-delay:-1.6999999999999957s}
+.secret-watermark span:nth-child(23){left:71%;top:21%;animation-delay:-3.3999999999999986s}
+.secret-watermark span:nth-child(24){left:14%;top:74%;animation-delay:-5.100000000000001s}
+@keyframes waterDrift{0%{transform:translate3d(0,0,0) scale(.96);filter:blur(.35px);opacity:.28}50%{opacity:.62}100%{transform:translate3d(5px,-7px,0) scale(1.04);filter:blur(.7px);opacity:.38}}
+header.top,main{position:relative;z-index:1}.bottom{z-index:10}
+@media(prefers-reduced-motion:reduce){.secret-watermark span{animation:none}}
 </style><link rel="stylesheet" href="portal.css?v=20261212-15"/></head>
 <body>
+<div class="secret-watermark" aria-hidden="true"><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span><span>ILOVEYOUKHUSHBOO</span></div>
 <header class="top"><div class="wrap">
 <div class="row"><div><h1>The Mock Test</h1><div class="muted">Learn · Practice · Excel</div></div><div class="timer hide" id="timer">90:00</div></div>
 <div class="progress hide" id="progress"><div class="bar" id="bar"></div></div>
