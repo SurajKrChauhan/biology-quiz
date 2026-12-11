@@ -67,6 +67,12 @@
   root.innerHTML=shell('SUBJECT',name,'Choose a test or chapter to continue.','yes')+'<div id="portal-content">'+content+'</div>';
   showPortal();
  }
+ function showReproductionFolder(){
+  state.chapter='Reproduction';
+  root.innerHTML=shell('FOLDER · REPRODUCTION','Reproduction','Choose a PYQ test to begin.','yes')+
+   '<div id="portal-content"><div class="portal-test-grid"><button type="button" class="portal-test" data-action="open-test:001"><span class="portal-icon" aria-hidden="true">📄</span><h3>Unit VI: Reproduction</h3><p>155 Objective Questions · 90 Minutes</p><span class="portal-arrow" aria-hidden="true">Open test →</span></button></div></div>';
+  showPortal();
+ }
  function showChapter(index){
   state.chapter=biologyChapters[index];
   root.innerHTML=shell('CHAPTER',state.chapter,'Select a test to begin.','yes')+
@@ -83,11 +89,7 @@
   if(kind==='category')showCategory(value);
   else if(kind==='subject')showSubject(value);
   else if(kind==='unit'&&value==='reproduction'){
-   const res=await fetch('tests.json?v=20261212-4');
-   if(!res.ok)return;
-   const tests=await res.json();
-   const test=tests.find(t=>t.id==='001'&&t.subject==='Class 12 Biology');
-   if(test){root.classList.add('hide');try{await window.openTestDirect(test);}catch(error){root.classList.remove('hide');root.innerHTML=shell('LOAD ERROR','Test open nahi hua','Please refresh and try again. '+String(error.message||error),'yes');showPortal();console.error(error);}}
+   showReproductionFolder();
   } else if(kind==='open-test'){
    const res=await fetch('tests.json?v=20261212-3');
    if(!res.ok)return;
