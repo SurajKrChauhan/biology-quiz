@@ -16,15 +16,16 @@ async function openTest(test){
  $('testTitle').textContent='TEST '+test.id+' — '+test.title;
  $('timeInstruction').textContent='Time limit: '+test.durationMinutes+' minutes.';
  $('timer').textContent=formatTime(remaining);$('timer').classList.remove('hide');$('progress').classList.remove('hide');$('bar').style.width='0%';
- document.querySelector('.bottom').classList.add('hide');window.scrollTo({top:0,behavior:'auto'});
+ document.querySelector('.bottom').classList.add('hide');
 }
 function showSubjects(){$('subjects').classList.remove('hide');$('catalog').classList.add('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('result').classList.add('hide');document.querySelector('.bottom').classList.add('hide');$('timer').classList.add('hide');$('progress').classList.add('hide');window.scrollTo({top:0,behavior:'auto'});}
 function formatTime(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
 function render(){
  const q=questions[current], selected=answers[q.n], locked=ended;
  const feedback=selected?`<div class="feedback ${selected===q.answer?'correct':'wrong'}"><strong>${selected===q.answer?'✓ Correct!':'✗ Incorrect'}</strong><p>Your answer: ${selected}. ${esc(q.opts[selected])}</p><p><strong>Correct answer: ${q.answer}. ${esc(q.correctText)}</strong></p><p>${esc(q.explanation)}</p><p class="lock-note">🔒 This answer is locked until the test is submitted.</p></div>`:'';
- $('questions').innerHTML=`<article class="qcard"><div class="qhead"><strong>Question ${q.n} / ${questions.length}</strong><span class="muted">${selected?'🔒 Answer locked':'Not answered'}</span></div><p class="qtext">${esc(q.q)}</p>${['A','B','C','D'].map(k=>`<label class="option ${selected?(k===q.answer?'right-option':(k===selected?'wrong-option':'')):''}"><input type="radio" name="q${q.n}" value="${k}" ${selected===k?'checked':''} ${(!started||locked||!!selected)?'disabled':''}><span><b>${k}.</b> ${esc(q.opts[k])}</span></label>`).join('')}${feedback}</article>`;
+ $('questions').innerHTML=`<nav class="question-nav" aria-label="Question navigation">${questions.map((item,index)=>`<button type="button" data-question-index="${index}" class="${index===current?'current ':''}${answers[item.n]?'answered':''}" aria-label="Go to question ${item.n}" ${index===current?'aria-current="step"':''}>${item.n}</button>`).join('')}</nav><article class="qcard"><div class="qhead"><strong>Question ${q.n}</strong><span class="muted">${selected?'🔒 Answer locked':'Not answered'}</span></div><p class="qtext">${esc(q.q)}</p>${['A','B','C','D'].map(k=>`<label class="option ${selected?(k===q.answer?'right-option':(k===selected?'wrong-option':'')):''}"><input type="radio" name="q${q.n}" value="${k}" ${selected===k?'checked':''} ${(!started||locked||!!selected)?'disabled':''}><span><b>${k}.</b> ${esc(q.opts[k])}</span></label>`).join('')}${feedback}</article>`;
  document.querySelectorAll(`input[name="q${q.n}"]`).forEach(el=>el.addEventListener('change',e=>{answers[q.n]=e.target.value;update();render();}));
+ document.querySelectorAll('[data-question-index]').forEach(button=>button.addEventListener('click',()=>{current=Number(button.dataset.questionIndex);render();}));
  $('prev').disabled=current===0;$('next').disabled=current===questions.length-1;
 }
 function update(){const n=Object.keys(answers).length;$('bar').style.width=(n/questions.length*100)+'%';}
@@ -51,6 +52,6 @@ $('start').addEventListener('click',()=>{if(started)return;started=true;$('intro
 $('prev').addEventListener('click',()=>{if(current>0){current--;render();}});
 $('next').addEventListener('click',()=>{if(current<questions.length-1){current++;render();}});
 $('submit').addEventListener('click',()=>submitTest(false));
-$('home').addEventListener('click',showCatalog);
+$('home').addEventListener('click',showSubjects);
 $('catalog').classList.add('hide');
 loadCatalog().catch(error=>{$('testList').textContent='Tests load nahi ho paaye. Page refresh karein.';console.error(error);});
