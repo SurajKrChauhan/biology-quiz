@@ -76,3 +76,6 @@
 .portal-test-file p{font-size:12px;line-height:1.4;margin:3px 0 0;color:#b9c9e3;font-weight:600;}
 .portal-test-file .portal-arrow{margin-left:auto;white-space:nowrap;font-size:13px;}
 @media(max-width:480px){.portal-folder-test-grid{grid-template-columns:minmax(0,1fr);max-width:100%;}}
+
+/* Allow the folder portal to be hidden when the quiz opens. */
+#portal.hide{display:none!important;}
