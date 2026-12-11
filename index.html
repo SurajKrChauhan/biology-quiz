@@ -21,6 +21,14 @@ main{max-width:900px;margin:24px auto;padding:0 14px 125px}
 .panel,.qcard{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.045));border:1px solid rgba(210,226,255,.18);border-radius:20px;padding:19px;margin-bottom:16px;box-shadow:0 18px 55px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.09);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);animation:riseIn .55s cubic-bezier(.2,.7,.2,1) both}
 @keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 #catalog>h2{font-size:23px;margin:0 0 6px;letter-spacing:-.4px}
+.catalog-hero{position:relative;overflow:hidden;padding:24px 21px;margin-bottom:18px;border:1px solid rgba(135,190,255,.24);border-radius:18px;background:linear-gradient(120deg,rgba(30,105,180,.22),rgba(111,72,177,.18)),rgba(255,255,255,.035)}
+.catalog-hero:after{content:"✦";position:absolute;right:22px;top:10px;font-size:76px;color:rgba(176,203,255,.12);transform:rotate(12deg)}
+.catalog-kicker{font-size:11px;letter-spacing:2px;font-weight:800;color:#8dd8ff;text-transform:uppercase}
+.catalog-hero h2{font-size:clamp(24px,5vw,34px);line-height:1.15;max-width:560px;margin:9px 0;color:#fff;letter-spacing:-.8px}
+.catalog-hero p{max-width:520px;line-height:1.6;margin:0;color:#b9c9e3}
+.catalog-features{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.catalog-features span{font-size:11px;color:#dceaff;border:1px solid rgba(190,215,255,.17);background:rgba(255,255,255,.055);padding:7px 10px;border-radius:30px}
+#testList{margin-top:14px}
 #testList .qcard{background:linear-gradient(115deg,rgba(33,93,154,.22),rgba(109,72,164,.14),rgba(255,255,255,.055));transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
 #testList .qcard:hover{transform:translateY(-4px);border-color:rgba(115,190,255,.48);box-shadow:0 22px 55px rgba(0,0,0,.3),0 0 28px rgba(68,145,255,.1)}
 #testList h3{margin:4px 0;font-size:19px}
@@ -53,7 +61,7 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <div class="progress hide" id="progress"><div class="bar" id="bar"></div></div>
 </div></header>
 <main>
-<section class="panel" id="catalog"><h2>Available Tests</h2><p class="muted">Choose a test to begin. New tests will appear here automatically.</p><div id="testList">Loading tests...</div></section>
+<section class="panel" id="catalog"><div class="catalog-hero"><div class="catalog-kicker">SMART PRACTICE · CLASS 12</div><h2>Your next Biology challenge starts here.</h2><p>Practice at your own pace, get instant answer feedback, and understand every concept with explanations.</p><div class="catalog-features"><span>✦ Instant feedback</span><span>◷ Timed tests</span><span>✓ Detailed solutions</span></div></div><h2>Choose your test</h2><p class="muted">Select a test below to view its instructions and begin. New tests will appear here automatically.</p><div id="testList">Loading tests...</div></section>
 <section class="panel hide" id="intro">
 <strong id="testTitle">Mock Test Instructions</strong>
 <ul class="muted"><li>Select one option (A, B, C or D) for each question.</li><li>You will immediately see whether your answer is correct or incorrect, with the explanation below the question.</li><li>Complete all questions and press Submit Test to see your score, percentage, accuracy and answer review.</li><li id="timeInstruction">Time limit is shown for this test.</li></ul>
@@ -62,5 +70,5 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <section id="questions"></section>
 <section class="panel hide result-page" id="result"><h2>Test submitted</h2><div class="result" id="summary"></div><h3>Answer review</h3><div class="review-tabs" id="reviewTabs"><button type="button" data-filter="correct" class="active">Correct</button><button type="button" data-filter="wrong">Incorrect</button><button type="button" data-filter="skipped">Skipped</button></div><div class="review-list" id="reviewList"></div><button class="btn secondary" id="review">Back to questions</button> <button class="btn secondary" id="home">All Tests</button></section>
 </main>
-<footer class="bottom"><div class="wrap"><span class="muted" id="status"></span><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button><button class="btn danger" id="submit">Submit Test</button></div></div></footer>
+<footer class="bottom hide"><div class="wrap"><span class="muted" id="status"></span><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button><button class="btn danger" id="submit">Submit Test</button></div></div></footer>
 <script src="script.js" defer></script></body></html>
