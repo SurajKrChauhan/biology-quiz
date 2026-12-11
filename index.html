@@ -59,8 +59,13 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 .subject-card{min-height:175px;border:1px solid rgba(190,215,255,.2);border-radius:18px;padding:20px;background:linear-gradient(145deg,rgba(43,112,190,.22),rgba(255,255,255,.055));display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 15px 38px rgba(0,0,0,.18)}
 .subject-card h3{font-size:23px;margin:0 0 7px}.subject-card p{color:#a9b8d2;font-size:13px;margin:0;line-height:1.5}.subject-card .btn{margin-top:18px;width:100%}.subject-card.disabled{opacity:.72;background:linear-gradient(145deg,rgba(100,110,130,.15),rgba(255,255,255,.035))}.subject-card.disabled .btn{background:rgba(255,255,255,.08);box-shadow:none;color:#c4cee0;cursor:default}
 @media(max-width:600px){.subject-grid{grid-template-columns:1fr}.subject-card{min-height:130px;padding:17px}.subject-card h3{font-size:21px}}
+
+.watermark{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:0;overflow:hidden}
+.watermark span{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,7vw,76px);font-weight:700;letter-spacing:2px;white-space:nowrap;transform:rotate(-18deg);background:linear-gradient(110deg,rgba(255,145,190,.42),rgba(183,145,255,.42),rgba(110,205,225,.38),rgba(255,190,130,.4));-webkit-background-clip:text;background-clip:text;color:transparent;filter:blur(.45px);opacity:.24;text-shadow:0 0 22px rgba(210,170,255,.08)}
+header.top,main,footer.bottom{position:relative;z-index:1}
 </style></head>
 <body>
+<div class="watermark" aria-hidden="true"><span>I Love You Khushboo</span></div>
 <header class="top"><div class="wrap">
 <div class="row"><div><h1>Biology Mock Test Series</h1><div class="muted">All tests in one place · Class 12 Biology</div></div><div class="timer hide" id="timer">90:00</div></div>
 <div class="progress hide" id="progress"><div class="bar" id="bar"></div></div>
@@ -84,4 +89,4 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <section class="panel hide result-page" id="result"><h2>Test submitted</h2><div class="result" id="summary"></div><h3>Answer review</h3><div class="review-tabs" id="reviewTabs"><button type="button" data-filter="correct" class="active">Correct</button><button type="button" data-filter="wrong">Incorrect</button><button type="button" data-filter="skipped">Skipped</button></div><div class="review-list" id="reviewList"></div><button class="btn secondary" id="home">Home</button></section>
 </main>
 <footer class="bottom hide"><div class="wrap"><button class="btn danger" id="submit">Submit Test</button><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button></div></div></footer>
-<script src="script.js?v=20261211-7" defer></script></body></html>
+<script src="script.js?v=20261211-8" defer></script></body></html>
