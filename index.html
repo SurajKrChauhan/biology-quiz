@@ -52,7 +52,7 @@ function render(){
  const q=questions[current], selected=answers[q.n], locked=ended;
  const feedback=selected?`<div class="feedback ${selected===q.answer?'correct':'wrong'}"><strong>${selected===q.answer?'✓ Correct!':'✗ Incorrect'}</strong><p>Your answer: ${selected}. ${esc(q.opts[selected])}</p><p><strong>Correct answer: ${q.answer}. ${esc(q.correctText)}</strong></p><p>${esc(q.explanation)}</p></div>`:'';
  $("questions").innerHTML=`<article class="qcard"><div class="qhead"><span class="muted">${selected?'Answered':'Not answered'}</span></div><p class="qtext">${esc(q.q)}</p>${["A","B","C","D"].map(k=>`<label class="option ${selected?(k===q.answer?'right-option':(k===selected?'wrong-option':'')):''}"><input type="radio" name="q${q.n}" value="${k}" ${selected===k?'checked':''} ${(!started||locked)?'disabled':''}><span><b>${k}.</b> ${esc(q.opts[k])}</span></label>`).join('')}${feedback}</article>`;
- document.querySelectorAll(`input[name="q${q.n}"]`).forEach(el=>el.addEventListener('change',e=>{answers[q.n]=e.target.value;update();renderGrid();render();}));
+ document.querySelectorAll(`input[name="q${q.n}"]`).forEach(el=>el.addEventListener('change',e=>{answers[q.n]=e.target.value;update();render();}));
  $("prev").disabled=current===0;$("next").disabled=current===154;$("status").textContent="";
 }
 function update(){const n=Object.keys(answers).length;$("bar").style.width=(n/155*100)+'%';}
@@ -70,7 +70,7 @@ function submitTest(auto=false){
  $("summary").innerHTML=`<div class="stats"><div><b>${correct}/155</b><span>Correct</span></div><div><b>${wrong}</b><span>Incorrect</span></div><div><b>${unanswered}</b><span>Skipped</span></div><div><b>${pct}%</b><span>Score percentage</span></div><div><b>${accuracy}%</b><span>Accuracy (attempted)</span></div><div><b>${attempted}/155</b><span>Attempted</span></div></div><p><strong>Time remaining:</strong> ${$("timer").textContent}</p>`;
  renderReview("correct");
  $("reviewTabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{renderReview(b.dataset.filter);$("reviewTabs").querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));});
- $("intro").classList.add("hide");$("questions").classList.add("hide");document.querySelector("#grid").parentElement.classList.add("hide");document.querySelector(".bottom").classList.add("hide");
+ $("intro").classList.add("hide");$("questions").classList.add("hide");document.querySelector(".bottom").classList.add("hide");
  $("submit").disabled=true;$("next").disabled=true;$("prev").disabled=true;$("status").textContent=auto?'Time is up — test auto-submitted':'Test submitted';render();$("result").scrollIntoView({behavior:'smooth'});
 }
 $("start").addEventListener('click',()=>{if(started)return;started=true;$("intro").classList.add('hide');interval=setInterval(tick,1000);render();document.getElementById('questions').scrollIntoView({behavior:'smooth',block:'start'});});
