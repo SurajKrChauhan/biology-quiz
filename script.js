@@ -16,7 +16,7 @@ async function openTest(test){
  $('testTitle').textContent='TEST '+test.id+' — '+test.title;
  $('timeInstruction').textContent='Time limit: '+test.durationMinutes+' minutes.';
  $('timer').textContent=formatTime(remaining);$('timer').classList.remove('hide');$('progress').classList.remove('hide');$('bar').style.width='0%';
- document.querySelector('.bottom').classList.add('hide');$('intro').scrollIntoView({behavior:'smooth'});
+ document.querySelector('.bottom').classList.add('hide');window.scrollTo({top:0,behavior:'auto'});
 }
 function formatTime(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
 function render(){
