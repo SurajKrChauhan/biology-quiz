@@ -89,3 +89,38 @@
 .portal-wide-grid .portal-card .portal-arrow{align-self:center;flex:0 0 auto;margin:0 0 0 auto;font-size:17px;}
 @media(max-width:620px){.portal-wide-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}}
 @media(max-width:390px){.portal-wide-grid{grid-template-columns:minmax(0,1fr);}.portal-wide-grid .portal-card{min-height:88px;padding:13px 15px;}}
+
+
+/* Refined narrow landscape cards for Home and Class 12 Board. */
+.portal-wide-grid{
+  grid-template-columns:minmax(0,560px);
+  justify-content:center;
+  gap:12px;
+}
+.portal-wide-grid .portal-card{
+  width:100%;
+  min-height:94px;
+  padding:15px 19px;
+  border-radius:17px;
+}
+.portal-wide-grid .portal-card h3{
+  font-size:20px;
+  line-height:1.25;
+  letter-spacing:-.35px;
+}
+.portal-wide-grid .portal-card p{
+  font-size:12px;
+  line-height:1.45;
+}
+.portal-wide-grid .portal-card .portal-icon{
+  flex-basis:46px;
+  width:46px;
+  height:46px;
+  font-size:24px;
+}
+.portal-wide-grid .portal-card .portal-arrow{font-size:18px}
+@media(max-width:620px){
+  .portal-wide-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .portal-wide-grid .portal-card{min-height:88px;padding:13px 15px}
+  .portal-wide-grid .portal-card h3{font-size:19px}
+}
