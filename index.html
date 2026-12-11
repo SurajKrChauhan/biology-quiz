@@ -66,6 +66,14 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <div class="progress hide" id="progress"><div class="bar" id="bar"></div></div>
 </div></header>
 <main>
+<section class="panel" id="subjects">
+  <div class="catalog-hero"><div class="catalog-kicker">LEARN · PRACTICE · EXCEL</div><h2>Choose your subject</h2><p>Select a subject to explore available mock tests.</p></div>
+  <div class="subject-grid">
+    <article class="subject-card disabled"><div><h3>Physics</h3><p>Practice tests will be added soon.</p></div><button class="btn" type="button" disabled>Coming Soon</button></article>
+    <article class="subject-card disabled"><div><h3>Chemistry</h3><p>Practice tests will be added soon.</p></div><button class="btn" type="button" disabled>Coming Soon</button></article>
+    <article class="subject-card"><div><h3>Biology</h3><p>Class 12 Biology mock tests and detailed explanations.</p></div><button class="btn" id="openBiology" type="button">Open Biology</button></article>
+  </div>
+</section>
 <section class="panel" id="catalog"><div class="catalog-hero"><div class="catalog-kicker">SMART PRACTICE · CLASS 12</div><h2>Your next Biology challenge starts here.</h2><p>Practice at your own pace, get instant answer feedback, and understand every concept with explanations.</p><div class="catalog-features"><span>✦ Instant feedback</span><span>◷ Timed tests</span><span>✓ Detailed solutions</span></div></div><div class="row"><h2>Choose your test</h2><button class="btn secondary" id="subjectsHome">← Subjects</button></div><p class="muted">Select a test below to view its instructions and begin. New tests will appear here automatically.</p><div id="testList">Loading tests...</div></section>
 <section class="panel hide" id="intro">
 <strong id="testTitle">Mock Test Instructions</strong>
@@ -76,4 +84,4 @@ button:disabled{opacity:.4;cursor:not-allowed;transform:none}
 <section class="panel hide result-page" id="result"><h2>Test submitted</h2><div class="result" id="summary"></div><h3>Answer review</h3><div class="review-tabs" id="reviewTabs"><button type="button" data-filter="correct" class="active">Correct</button><button type="button" data-filter="wrong">Incorrect</button><button type="button" data-filter="skipped">Skipped</button></div><div class="review-list" id="reviewList"></div><button class="btn secondary" id="home">Home</button></section>
 </main>
 <footer class="bottom hide"><div class="wrap"><button class="btn danger" id="submit">Submit Test</button><div class="actions"><button class="btn secondary" id="prev">Previous</button><button class="btn secondary" id="next">Next</button></div></div></footer>
-<script src="script.js?v=20261211-5" defer></script></body></html>
+<script src="script.js?v=20261211-6" defer></script></body></html>
