@@ -52,3 +52,10 @@
 .portal-chapter-number{flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:9px;background:rgba(91,163,255,.16);color:#a9d5ff;font-size:11px;font-weight:850}
 @media(max-width:620px){.portal-hero{min-height:158px}.portal-hero h2{font-size:clamp(29px,8vw,36px)}}
 @media(prefers-reduced-motion:reduce){.portal-shell{animation:none}.portal-card,.portal-test,.portal-back{transition:none}}
+
+/* Reproduction combined chapter: show its test as a named file, not a numbered tile. */
+.portal-folder-test-grid{grid-template-columns:minmax(0,1fr);max-width:420px}
+.portal-test-file{min-height:82px;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding:16px 19px;text-align:left;letter-spacing:0}
+.portal-test-file span{font-size:25px;line-height:1}
+.portal-test-file small{font-size:15px;font-weight:750;color:#eaf2ff;letter-spacing:0}
+@media(max-width:620px){.portal-folder-test-grid{grid-template-columns:minmax(0,1fr)}}
