@@ -89,7 +89,13 @@
   const value=parts.join(':');
   if(kind==='category')showCategory(value);
   else if(kind==='subject')showSubject(value);
-  else if(kind==='unit'&&value==='reproduction')showUnitFolder();
+  else if(kind==='unit'&&value==='reproduction'){
+   const res=await fetch('tests.json?v=20261212-2');
+   if(!res.ok)return;
+   const tests=await res.json();
+   const test=tests.find(t=>t.id==='001');
+   if(test){root.classList.add('hide');await window.openTest(test);}
+  }
   else if(kind==='chapter')showChapter(Number(value));
   else if(a==='back'){
    if(state.chapter!==null)showSubject(state.subject);
