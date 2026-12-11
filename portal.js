@@ -56,6 +56,7 @@
   const isNeet=state.category==='NEET';
   const isUG=state.category==='UG';
   let content='';
+  content+='<h3 class="portal-section-title">'+(isUG?'Complete Subject Test':'Full Syllabus Test')+'</h3><div class="portal-empty">Coming Soon</div>';
   if(isBio){
    content+='<h3 class="portal-section-title">Available Unit Test</h3><div class="portal-test-grid"><button type="button" class="portal-test" data-action="existing-test" data-test-id="001">001</button></div>';
    content+='<h3 class="portal-section-title">Chapter-wise Tests</h3><div class="portal-grid">'+biologyChapters.map((ch,i)=>buttonCard(ch,'📘','Chapter-wise practice','chapter:'+i,false)).join('')+'</div>';
