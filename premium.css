@@ -1,0 +1,109 @@
+/* The Mock Test — premium visual refinement (preview branch only) */
+:root{
+  --pm-line:rgba(190,215,255,.17);
+  --pm-glass:rgba(15,25,48,.72);
+  --pm-cyan:#78e4ef;
+  --pm-blue:#75aaff;
+  --pm-violet:#b69aff;
+  --pm-text:#f4f7ff;
+  --pm-muted:#aebed8;
+}
+html{scroll-behavior:smooth}
+body{
+  background:
+    radial-gradient(ellipse at 8% 4%,rgba(38,143,194,.19),transparent 34%),
+    radial-gradient(ellipse at 94% 14%,rgba(132,87,207,.18),transparent 32%),
+    radial-gradient(ellipse at 50% 100%,rgba(30,92,151,.12),transparent 40%),
+    linear-gradient(145deg,#070c19 0%,#0c1630 48%,#090f20 100%);
+  background-attachment:fixed;
+}
+header.top{
+  background:rgba(7,13,28,.78);
+  border-bottom-color:rgba(160,197,255,.19);
+  box-shadow:0 12px 40px rgba(0,0,0,.22);
+}
+header.top h1{
+  font-size:clamp(21px,4vw,28px);
+  letter-spacing:-.8px;
+  background:linear-gradient(100deg,#fff 15%,#c5eaff 58%,#cdbaff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+header.top .muted{letter-spacing:.08em;font-size:10px;text-transform:uppercase;color:#9eb9df}
+main{max-width:960px}
+.panel,.qcard{
+  border-color:var(--pm-line);
+  background:linear-gradient(145deg,rgba(22,36,66,.78),rgba(12,21,42,.69));
+  box-shadow:0 22px 60px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.075);
+}
+.portal-hero,.catalog-hero{
+  border-color:rgba(133,193,255,.27);
+  background:
+    radial-gradient(ellipse at 90% 0%,rgba(167,131,255,.16),transparent 42%),
+    linear-gradient(120deg,rgba(24,105,164,.25),rgba(99,73,164,.19)),
+    rgba(255,255,255,.025);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 16px 42px rgba(0,0,0,.13);
+}
+.portal-kicker,.catalog-kicker{color:#8de6f2;letter-spacing:2.2px}
+.portal-hero h2,.catalog-hero h2{ text-wrap:balance }
+.portal-card,.portal-test,.subject-card{
+  border-color:rgba(172,205,255,.2);
+  background:linear-gradient(145deg,rgba(39,74,124,.34),rgba(26,36,69,.48) 55%,rgba(255,255,255,.035));
+  box-shadow:0 14px 34px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.075);
+}
+.portal-card:before,.subject-card:before{
+  content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(115deg,transparent 15%,rgba(255,255,255,.055) 48%,transparent 78%);
+  opacity:0;transition:opacity .25s ease;
+}
+.portal-card:hover:before,.subject-card:hover:before{opacity:1}
+.portal-card:hover,.subject-card:not(.disabled):hover{
+  border-color:rgba(125,210,239,.48);
+  box-shadow:0 22px 48px rgba(0,0,0,.28),0 0 26px rgba(65,159,214,.09),inset 0 1px 0 rgba(255,255,255,.1);
+}
+.portal-icon,.subject-icon{
+  background:linear-gradient(145deg,rgba(90,190,220,.2),rgba(142,111,224,.2));
+  border-color:rgba(163,218,255,.25);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 24px rgba(0,0,0,.18);
+}
+.btn{
+  background:linear-gradient(105deg,#267fc2,#6259d8 72%,#8062d8);
+  border-color:rgba(184,220,255,.22);
+  box-shadow:0 9px 25px rgba(42,105,190,.26),inset 0 1px 0 rgba(255,255,255,.16);
+}
+.btn.secondary{
+  background:rgba(255,255,255,.065);
+  border-color:rgba(190,215,255,.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07);
+}
+.portal-back{margin-bottom:18px}
+.portal-section-title{letter-spacing:.01em}
+.portal-empty{border-color:rgba(176,203,255,.22);background:rgba(255,255,255,.035)}
+.question-nav button{
+  background:rgba(255,255,255,.055);
+  border-color:rgba(178,207,255,.2);
+  transition:background .18s,border-color .18s,transform .18s;
+}
+.question-nav button:hover{transform:translateY(-2px);border-color:rgba(120,211,235,.58)}
+.option{
+  background:rgba(255,255,255,.035);
+  border-color:rgba(184,209,255,.16);
+}
+.option:hover{background:rgba(70,150,204,.12);border-color:rgba(115,206,232,.5)}
+.option:has(input:checked){border-color:#79b9ff;background:rgba(58,130,209,.17)}
+.feedback{box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.bottom{
+  background:rgba(7,13,27,.86);
+  border-top-color:rgba(168,202,255,.2);
+  box-shadow:0 -14px 42px rgba(0,0,0,.27);
+}
+.result-page{border-color:rgba(135,196,255,.24)}
+@media(max-width:620px){
+  main{padding-bottom:132px}
+  .portal-hero,.catalog-hero{border-radius:17px}
+  .portal-card{box-shadow:0 10px 25px rgba(0,0,0,.19),inset 0 1px 0 rgba(255,255,255,.06)}
+  .bottom{padding-bottom:max(9px,env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .portal-card:before,.subject-card:before{transition:none}
+}
