@@ -73,10 +73,19 @@
   root.innerHTML=shell('SUBJECT',name,'Choose a test or chapter to continue.','yes')+'<div id="portal-content">'+content+'</div>';
   showPortal();
  }
- function showReproductionFolder(){
+ async function showReproductionFolder(){
   state.chapter='Reproduction';
-  root.innerHTML=shell('BIOLOGY · CHAPTER FOLDER','Reproduction','Open the available Reproduction test.','yes')+
-   '<div id="portal-content"><div class="portal-test-grid portal-folder-test-grid"><button type="button" class="portal-test portal-test-file" data-action="open-test:001"><span aria-hidden="true">📄</span><div><h3>Unit VI: Reproduction ✓</h3><p>155 Objective Questions · 90 Minutes</p></div><span class="portal-arrow" aria-hidden="true">Open test →</span></button></div></div>';
+  let tests=[];
+  try{
+   const res=await fetch('tests.json?v=20261213-1');
+   if(res.ok)tests=await res.json();
+  }catch(error){console.error('Reproduction tests could not be loaded',error);}
+  const cards=tests.map(t=>t.id==='002'
+   ? '<button type="button" class="portal-test portal-test-file portal-file-card easy-reproduction-card" data-action="open-test:002"><span class="portal-file-icon" aria-hidden="true">📘</span><span class="portal-file-copy"><span class="easy-badge">EASY · TEST 002</span><strong>Reproduction Chapter 1</strong><small>200 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>'
+   : '<button type="button" class="portal-test portal-test-file portal-file-card" data-action="open-test:'+t.id+'"><span class="portal-file-icon" aria-hidden="true">📄</span><span class="portal-file-copy"><strong>Unit VI: Reproduction ✓</strong><small>155 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>'
+  ).join('');
+  root.innerHTML=shell('BIOLOGY · CHAPTER FOLDER','Reproduction','Choose a test to begin.','yes')+
+   '<div id="portal-content"><div class="portal-folder-files">'+(cards||'<p class="portal-empty">No tests available.</p>')+'</div></div>';
   showPortal();
  }
  function showChapter(index){
@@ -97,7 +106,7 @@
   else if(kind==='unit'&&value==='reproduction'){
    showReproductionFolder();
   } else if(kind==='open-test'){
-   const res=await fetch('tests.json?v=20261212-3');
+   const res=await fetch('tests.json?v=20261213-1');
    if(!res.ok)return;
    const tests=await res.json();
    const test=tests.find(t=>t.id===value);
