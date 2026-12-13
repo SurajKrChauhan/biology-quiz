@@ -1,0 +1,2758 @@
+[
+  {
+    "n": 1,
+    "q": "Identify the plant in which emasculation is not required for artificial hybridisation.",
+    "opts": {
+      "A": "Rice",
+      "B": "Wheat",
+      "C": "Pea",
+      "D": "Papaya"
+    },
+    "answer": "D",
+    "correctText": "Papaya",
+    "explanation": "Papaya is dioecious: female plants bear only pistillate flowers (no anthers), so emasculation is unnecessary. Only bagging is needed.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 2,
+    "q": "A typical angiosperm anther is:",
+    "opts": {
+      "A": "Monothecous",
+      "B": "Dithecous",
+      "C": "Trithecous",
+      "D": "Tetrathecous"
+    },
+    "answer": "B",
+    "correctText": "Dithecous",
+    "explanation": "The anther is bilobed and each lobe has two thecae, so it is dithecous.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 3,
+    "q": "The number of microsporangia in a typical anther is:",
+    "opts": {
+      "A": "One",
+      "B": "Two",
+      "C": "Four",
+      "D": "Eight"
+    },
+    "answer": "C",
+    "correctText": "Four",
+    "explanation": "Each theca has two microsporangia, so a typical anther has four (one at each corner).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 4,
+    "q": "The innermost wall layer of a microsporangium is the:",
+    "opts": {
+      "A": "Epidermis",
+      "B": "Endothecium",
+      "C": "Middle layer",
+      "D": "Tapetum"
+    },
+    "answer": "D",
+    "correctText": "Tapetum",
+    "explanation": "Wall layers from outside in: epidermis, endothecium, middle layers, tapetum. The tapetum is innermost and nourishes the pollen.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 5,
+    "q": "The hard outer wall of a pollen grain is made of:",
+    "opts": {
+      "A": "Cellulose",
+      "B": "Pectin",
+      "C": "Sporopollenin",
+      "D": "Lignin"
+    },
+    "answer": "C",
+    "correctText": "Sporopollenin",
+    "explanation": "Sporopollenin is among the most resistant organic materials known; it withstands strong acids, alkalis and high temperature.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 6,
+    "q": "Pollen grains are stored in pollen banks using:",
+    "opts": {
+      "A": "Liquid nitrogen",
+      "B": "Hot air",
+      "C": "Distilled water",
+      "D": "Sugar solution"
+    },
+    "answer": "A",
+    "correctText": "Liquid nitrogen",
+    "explanation": "Pollen is cryopreserved at −196°C in liquid nitrogen and kept in pollen banks for later breeding use.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 7,
+    "q": "In which plant do pollen grains lose viability within about 30 minutes of release?",
+    "opts": {
+      "A": "Pea",
+      "B": "Rice",
+      "C": "Rose",
+      "D": "Tomato"
+    },
+    "answer": "B",
+    "correctText": "Rice",
+    "explanation": "Rice and wheat pollen lose viability within about 30 minutes. Pollen of Rosaceae, Leguminosae and Solanaceae stays viable for months.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 8,
+    "q": "The stalk that attaches an ovule to the placenta is the:",
+    "opts": {
+      "A": "Hilum",
+      "B": "Chalaza",
+      "C": "Funicle",
+      "D": "Micropyle"
+    },
+    "answer": "C",
+    "correctText": "Funicle",
+    "explanation": "The funicle is the stalk joining ovule to placenta. The hilum is the point where they join.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 9,
+    "q": "The female gametophyte of angiosperms is the:",
+    "opts": {
+      "A": "Ovule",
+      "B": "Embryo sac",
+      "C": "Nucellus",
+      "D": "Ovary"
+    },
+    "answer": "B",
+    "correctText": "Embryo sac",
+    "explanation": "The embryo sac, formed from the functional megaspore, is the female gametophyte. The ovule itself is the megasporangium.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 10,
+    "q": "A mature angiosperm embryo sac is usually:",
+    "opts": {
+      "A": "7-celled, 7-nucleate",
+      "B": "8-celled, 8-nucleate",
+      "C": "7-celled, 8-nucleate",
+      "D": "8-celled, 7-nucleate"
+    },
+    "answer": "C",
+    "correctText": "7-celled, 8-nucleate",
+    "explanation": "Egg apparatus (3 cells) + 3 antipodals + 1 central cell = 7 cells. The central cell has 2 polar nuclei, giving 8 nuclei.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 11,
+    "q": "Transfer of pollen from anther to stigma of the same flower is:",
+    "opts": {
+      "A": "Xenogamy",
+      "B": "Autogamy",
+      "C": "Geitonogamy",
+      "D": "Apomixis"
+    },
+    "answer": "B",
+    "correctText": "Autogamy",
+    "explanation": "Autogamy is within the same flower, geitonogamy is between flowers of one plant, and xenogamy is between different plants.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 12,
+    "q": "Which type of pollination brings genetically different pollen to the stigma?",
+    "opts": {
+      "A": "Autogamy",
+      "B": "Cleistogamy",
+      "C": "Geitonogamy",
+      "D": "Xenogamy"
+    },
+    "answer": "D",
+    "correctText": "Xenogamy",
+    "explanation": "Only xenogamy (cross-pollination) delivers genetically different pollen, because it comes from another plant.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 13,
+    "q": "Which of these is a water-pollinated plant?",
+    "opts": {
+      "A": "Water lily",
+      "B": "Water hyacinth",
+      "C": "Vallisneria",
+      "D": "Maize"
+    },
+    "answer": "C",
+    "correctText": "Vallisneria",
+    "explanation": "Vallisneria and Zostera are pollinated by water. Water lily and water hyacinth use insects or wind.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 14,
+    "q": "Which plant has a close two-way relationship with a species of moth?",
+    "opts": {
+      "A": "Yucca",
+      "B": "Mango",
+      "C": "Castor",
+      "D": "Zostera"
+    },
+    "answer": "A",
+    "correctText": "Yucca",
+    "explanation": "Yucca and the Pronuba moth are obligate partners: the moth pollinates, and its larvae feed on some of the seeds.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 15,
+    "q": "The product of syngamy is the:",
+    "opts": {
+      "A": "Endosperm",
+      "B": "Zygote",
+      "C": "Perisperm",
+      "D": "Antipodal"
+    },
+    "answer": "B",
+    "correctText": "Zygote",
+    "explanation": "Syngamy is the fusion of male gamete and egg, forming the zygote. Triple fusion forms the PEN.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 16,
+    "q": "The ploidy of the primary endosperm nucleus is usually:",
+    "opts": {
+      "A": "Haploid",
+      "B": "Diploid",
+      "C": "Triploid",
+      "D": "Tetraploid"
+    },
+    "answer": "C",
+    "correctText": "Triploid",
+    "explanation": "One male gamete (n) fuses with two polar nuclei (n + n), giving a triploid (3n) primary endosperm nucleus.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 17,
+    "q": "The single cotyledon of the grass family is called the:",
+    "opts": {
+      "A": "Coleoptile",
+      "B": "Scutellum",
+      "C": "Coleorrhiza",
+      "D": "Epicotyl"
+    },
+    "answer": "B",
+    "correctText": "Scutellum",
+    "explanation": "The scutellum is the single shield-shaped cotyledon of the grass (monocot) embryo.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 18,
+    "q": "Which is a non-albuminous seed?",
+    "opts": {
+      "A": "Castor",
+      "B": "Wheat",
+      "C": "Pea",
+      "D": "Maize"
+    },
+    "answer": "C",
+    "correctText": "Pea",
+    "explanation": "In pea the endosperm is fully used up by the embryo, so the seed is non-albuminous. Castor, wheat and maize keep endosperm.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 19,
+    "q": "Perisperm present in the seed of black pepper is the remnant of:",
+    "opts": {
+      "A": "Ovary",
+      "B": "Nucellus",
+      "C": "Anther",
+      "D": "Megaspore"
+    },
+    "answer": "B",
+    "correctText": "Nucellus",
+    "explanation": "Perisperm is the persistent nucellus found in black pepper and beet seeds.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 20,
+    "q": "Which of these is a false fruit?",
+    "opts": {
+      "A": "Mango",
+      "B": "Orange",
+      "C": "Apple",
+      "D": "Guava"
+    },
+    "answer": "C",
+    "correctText": "Apple",
+    "explanation": "In apple the edible part is the thalamus, not just the ovary, so it is a false fruit. Mango, orange and guava are true fruits.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 21,
+    "q": "The fruit wall that develops from the ovary wall is the:",
+    "opts": {
+      "A": "Pericarp",
+      "B": "Perisperm",
+      "C": "Seed coat",
+      "D": "Thalamus"
+    },
+    "answer": "A",
+    "correctText": "Pericarp",
+    "explanation": "The ovary wall develops into the pericarp (fruit wall).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 22,
+    "q": "Which is an example of a parthenocarpic fruit?",
+    "opts": {
+      "A": "Banana",
+      "B": "Strawberry",
+      "C": "Cashew",
+      "D": "Groundnut"
+    },
+    "answer": "A",
+    "correctText": "Banana",
+    "explanation": "Banana forms fruit without fertilisation, so it is seedless and parthenocarpic.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 23,
+    "q": "Seed formation without fertilisation is called:",
+    "opts": {
+      "A": "Parthenocarpy",
+      "B": "Polyembryony",
+      "C": "Apomixis",
+      "D": "Emasculation"
+    },
+    "answer": "C",
+    "correctText": "Apomixis",
+    "explanation": "Apomixis is seed formation without fertilisation. Parthenocarpy is fruit formation without fertilisation.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 24,
+    "q": "Polyembryony is commonly seen in:",
+    "opts": {
+      "A": "Citrus",
+      "B": "Wheat",
+      "C": "Pea",
+      "D": "Papaya"
+    },
+    "answer": "A",
+    "correctText": "Citrus",
+    "explanation": "Citrus (and mango) show nucellar polyembryony, with many embryos in one seed.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 25,
+    "q": "A (Assertion): Apomixis leads to production of genetically identical offspring. R (Reason): Apomixis involves fertilisation between two genetically similar plants.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "C",
+    "correctText": "A is true, R is false",
+    "explanation": "A is true: apomixis gives clones. R is false because apomixis involves no fertilisation at all.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 26,
+    "q": "A (Assertion): Pollen grains are well preserved as fossils. R (Reason): Their exine contains sporopollenin.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Sporopollenin in the exine resists decay, so pollen fossilises well. R explains A.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 27,
+    "q": "A (Assertion): Cleistogamous flowers are invariably autogamous. R (Reason): These flowers do not open.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Cleistogamous flowers never open, so pollen can only land on their own stigma. Autogamy is guaranteed.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 28,
+    "q": "A (Assertion): Wind-pollinated flowers produce large amounts of pollen. R (Reason): Pollen reaching the stigma by wind is a matter of chance.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Wind pollination is chancy, so the plant compensates by making huge amounts of pollen. R explains A.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 29,
+    "q": "A (Assertion): Geitonogamy is genetically similar to autogamy. R (Reason): The pollen comes from a different plant.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "C",
+    "correctText": "A is true, R is false",
+    "explanation": "A is true: both involve pollen from the same plant, so genetically similar. R is false because the pollen is not from a different plant.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 30,
+    "q": "A (Assertion): Coconut water is a free-nuclear endosperm. R (Reason): It contains many nuclei not separated by cell walls.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Tender coconut water is free-nuclear endosperm: many nuclei without cell walls. R explains A.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 31,
+    "q": "The process of formation of microspores from a pollen mother cell is called _____",
+    "opts": {
+      "A": "microsporogenesis",
+      "B": "micropyle",
+      "C": "hilum",
+      "D": "antipodals"
+    },
+    "answer": "A",
+    "correctText": "microsporogenesis",
+    "explanation": "A pollen mother cell undergoes meiosis to form a microspore tetrad. This is microsporogenesis.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 32,
+    "q": "The small opening at the tip of the integuments is the _____",
+    "opts": {
+      "A": "micropyle",
+      "B": "microsporogenesis",
+      "C": "hilum",
+      "D": "antipodals"
+    },
+    "answer": "A",
+    "correctText": "micropyle",
+    "explanation": "The micropyle is the opening at the integument tip. It lets the pollen tube enter.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 33,
+    "q": "The junction between the ovule and funicle is called the _____",
+    "opts": {
+      "A": "hilum",
+      "B": "micropyle",
+      "C": "antipodals",
+      "D": "microsporogenesis"
+    },
+    "answer": "A",
+    "correctText": "hilum",
+    "explanation": "The hilum is where the ovule joins its stalk (funicle).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 34,
+    "q": "The three cells at the chalazal end of the embryo sac are the _____",
+    "opts": {
+      "A": "antipodals",
+      "B": "hilum",
+      "C": "filiform",
+      "D": "micropyle"
+    },
+    "answer": "A",
+    "correctText": "antipodals",
+    "explanation": "Three antipodal cells sit at the chalazal end. The egg apparatus is at the micropylar end.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 35,
+    "q": "Pollen tube entry into a synergid is guided by the _____ apparatus.",
+    "opts": {
+      "A": "Filiform",
+      "B": "antipodals",
+      "C": "emasculation",
+      "D": "hilum"
+    },
+    "answer": "A",
+    "correctText": "Filiform",
+    "explanation": "The filiform apparatus on the synergids guides the pollen tube into the synergid.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 36,
+    "q": "Removal of anthers from a bisexual flower bud is called _____",
+    "opts": {
+      "A": "emasculation",
+      "B": "filiform",
+      "C": "integuments",
+      "D": "antipodals"
+    },
+    "answer": "A",
+    "correctText": "emasculation",
+    "explanation": "Removing anthers from a bisexual bud before they dehisce is emasculation.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 37,
+    "q": "The part of the ovule that develops into the protective coats of the seed is the _____",
+    "opts": {
+      "A": "integuments",
+      "B": "emasculation",
+      "C": "carrot",
+      "D": "filiform"
+    },
+    "answer": "A",
+    "correctText": "integuments",
+    "explanation": "Integuments harden into the seed coats (testa and tegmen).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 38,
+    "q": "Parthenium is also known as _____ grass.",
+    "opts": {
+      "A": "Carrot grass",
+      "B": "integuments",
+      "C": "True",
+      "D": "emasculation"
+    },
+    "answer": "A",
+    "correctText": "Carrot grass",
+    "explanation": "Parthenium (carrot grass or congress grass) is a major cause of pollen allergy.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 39,
+    "q": "The tapetum nourishes developing pollen grains.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "The tapetum is the nutritive layer, feeding the developing pollen grains.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 40,
+    "q": "Sporopollenin is present at the germ pores.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Sporopollenin is absent at germ pores. That gap lets the pollen tube emerge.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 41,
+    "q": "Each microspore mother cell gives rise to four pollen grains.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "One microspore mother cell gives 4 microspores by meiosis, which become 4 pollen grains.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 42,
+    "q": "In most flowering plants, only one megaspore remains functional.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Usually the chalazal megaspore stays functional and the other three degenerate (monosporic development).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 43,
+    "q": "Papaya is a monoecious plant.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Papaya is dioecious: male and female flowers are on separate plants.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 44,
+    "q": "Endosperm development usually precedes embryo development.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Endosperm develops first so food is ready for the developing embryo.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 45,
+    "q": "Unisexual female flowers need emasculation before bagging.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Unisexual female flowers have no anthers, so they need only bagging, not emasculation.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 46,
+    "q": "Hybrid seeds must be produced every year because their progeny segregate.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "F1 hybrid seeds segregate in the next generation and lose hybrid vigour, so fresh seed is needed each year.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 47,
+    "q": "Match Column I with Column II: P. Stigma 1. Megasporangium Q. Style 2. Landing platform for pollen R. Ovary 3. Basal swollen part S. Ovule 4. Elongated slender part",
+    "opts": {
+      "A": "P2 Q4 R3 S1",
+      "B": "P4 Q2 R1 S3",
+      "C": "P1 Q3 R2 S4",
+      "D": "P3 Q1 R4 S2"
+    },
+    "answer": "A",
+    "correctText": "P2 Q4 R3 S1",
+    "explanation": "Stigma → Landing platform for pollen ; Style → Elongated slender part ; Ovary → Basal swollen part ; Ovule → Megasporangium The stigma is the landing platform, the style is the elongated slender part, the ovary is the swollen base, and the ovule is the megasporangium.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 48,
+    "q": "Match Column I with Column II: P. Ovule 1. Embryo Q. Ovary 2. Seed coat R. Zygote 3. Seed S. Integuments 4. Fruit",
+    "opts": {
+      "A": "P4 Q3 R2 S1",
+      "B": "P3 Q4 R1 S2",
+      "C": "P1 Q2 R3 S4",
+      "D": "P2 Q1 R4 S3"
+    },
+    "answer": "B",
+    "correctText": "P3 Q4 R1 S2",
+    "explanation": "Ovule → Seed ; Ovary → Fruit ; Zygote → Embryo ; Integuments → Seed coat Ovule becomes seed, ovary becomes fruit, zygote becomes embryo, and integuments become seed coat.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 49,
+    "q": "Match Column I with Column II: P. Vallisneria 1. Marine seagrass Q. Zostera 2. Wind pollination R. Maize 3. Provides a site for egg laying S. Amorphophallus 4. Freshwater plant",
+    "opts": {
+      "A": "P1 Q4 R3 S2",
+      "B": "P2 Q3 R4 S1",
+      "C": "P4 Q1 R2 S3",
+      "D": "P3 Q2 R1 S4"
+    },
+    "answer": "C",
+    "correctText": "P4 Q1 R2 S3",
+    "explanation": "Vallisneria → Freshwater plant ; Zostera → Marine seagrass ; Maize → Wind pollination ; Amorphophallus → Provides a site for egg laying Vallisneria is a freshwater plant, Zostera is a marine seagrass, maize is wind-pollinated, and Amorphophallus provides an egg-laying site for pollinators.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 50,
+    "q": "I. Pollen grains represent male gametophytes. II. The intine is made of cellulose and pectin.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "C",
+    "correctText": "Both are correct",
+    "explanation": "The pollen grain is the male gametophyte. The intine is cellulose and pectin; the exine is sporopollenin.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 51,
+    "q": "I. Synergids lie at the micropylar end. II. Polar nuclei lie in the central cell.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "C",
+    "correctText": "Both are correct",
+    "explanation": "The egg apparatus (egg + 2 synergids) lies at the micropylar end. The two polar nuclei lie in the large central cell.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 52,
+    "q": "I. Wind-pollinated pollen is usually sticky. II. Insect-pollinated flowers are often colourful and fragrant.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "B",
+    "correctText": "Only II is correct",
+    "explanation": "Wind-pollinated pollen is light and non-sticky. Insect-pollinated flowers are colourful and fragrant, so only II is correct.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 53,
+    "q": "I. Self-incompatibility is a genetic mechanism. II. It encourages self-fertilisation.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "A",
+    "correctText": "Only I is correct",
+    "explanation": "Self-incompatibility is genetically controlled and prevents self-pollen from fertilising. So II is wrong; it discourages selfing.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 54,
+    "q": "Select the INCORRECT statement about microsporangium wall layers.",
+    "opts": {
+      "A": "The epidermis is outermost",
+      "B": "Tapetal cells have dense cytoplasm",
+      "C": "The tapetum is the outermost layer",
+      "D": "Outer layers help protection and dehiscence"
+    },
+    "answer": "C",
+    "correctText": "The tapetum is the outermost layer",
+    "explanation": "The tapetum is the innermost layer, not the outermost.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 55,
+    "q": "Select the CORRECT statement about double fertilisation.",
+    "opts": {
+      "A": "It involves one male gamete",
+      "B": "It includes syngamy and triple fusion",
+      "C": "It occurs in the anther",
+      "D": "It produces two zygotes"
+    },
+    "answer": "B",
+    "correctText": "It includes syngamy and triple fusion",
+    "explanation": "Double fertilisation is syngamy plus triple fusion, using two male gametes in the embryo sac.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 56,
+    "q": "Select the INCORRECT statement about seeds.",
+    "opts": {
+      "A": "Seed coats develop from integuments",
+      "B": "Mature seeds are relatively dry",
+      "C": "Seeds develop from ovaries",
+      "D": "The micropyle remains as a small pore"
+    },
+    "answer": "C",
+    "correctText": "Seeds develop from ovaries",
+    "explanation": "Seeds develop from ovules; ovaries develop into fruits.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 57,
+    "q": "Select the CORRECT statement about pollen-pistil interaction.",
+    "opts": {
+      "A": "The pistil can recognise compatible pollen",
+      "B": "Every pollen grain is accepted",
+      "C": "It begins after seed formation",
+      "D": "It involves no chemical components"
+    },
+    "answer": "A",
+    "correctText": "The pistil can recognise compatible pollen",
+    "explanation": "The pistil recognises compatible pollen by chemical signals and accepts or rejects it.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 58,
+    "q": "Open flowers with exposed anthers and stigma.",
+    "opts": {
+      "A": "chasmogamous",
+      "B": "geitonogamy",
+      "C": "triple fusion",
+      "D": "parthenocarpic fruit"
+    },
+    "answer": "A",
+    "correctText": "chasmogamous",
+    "explanation": "Chasmogamous flowers open with exposed anthers and stigma; cleistogamous flowers stay closed.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 59,
+    "q": "Pollen transfer between two different flowers on the same plant.",
+    "opts": {
+      "A": "geitonogamy",
+      "B": "chasmogamous",
+      "C": "triple fusion",
+      "D": "parthenocarpic fruit"
+    },
+    "answer": "A",
+    "correctText": "geitonogamy",
+    "explanation": "Pollen moves between two flowers of the same plant. It is genetically like autogamy.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 60,
+    "q": "Fusion of one male gamete with the two polar nuclei.",
+    "opts": {
+      "A": "triple fusion",
+      "B": "geitonogamy",
+      "C": "parthenocarpic fruit",
+      "D": "chasmogamous"
+    },
+    "answer": "A",
+    "correctText": "triple fusion",
+    "explanation": "One male gamete fuses with two polar nuclei, forming the PEN (3n).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 61,
+    "q": "Fruit that develops without fertilisation.",
+    "opts": {
+      "A": "parthenocarpic fruit",
+      "B": "triple fusion",
+      "C": "dormancy",
+      "D": "geitonogamy"
+    },
+    "answer": "A",
+    "correctText": "parthenocarpic fruit",
+    "explanation": "Fruit that develops without fertilisation is seedless, like banana.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 62,
+    "q": "State of inactivity of the embryo in a mature seed.",
+    "opts": {
+      "A": "dormancy",
+      "B": "parthenocarpic fruit",
+      "C": "coleoptile",
+      "D": "triple fusion"
+    },
+    "answer": "A",
+    "correctText": "dormancy",
+    "explanation": "Dormancy is the resting state of a mature seed's embryo until conditions suit germination.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 63,
+    "q": "The protective sheath enclosing the shoot apex in a grass embryo.",
+    "opts": {
+      "A": "coleoptile",
+      "B": "dormancy",
+      "C": "bagging",
+      "D": "parthenocarpic fruit"
+    },
+    "answer": "A",
+    "correctText": "coleoptile",
+    "explanation": "The coleoptile covers the plumule. The coleorhiza covers the radicle.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 64,
+    "q": "Covering an emasculated flower to prevent unwanted pollination.",
+    "opts": {
+      "A": "Bagging",
+      "B": "coleoptile",
+      "C": "dormancy",
+      "D": "parthenocarpic fruit"
+    },
+    "answer": "A",
+    "correctText": "Bagging",
+    "explanation": "Bagging covers the emasculated flower to prevent unwanted pollen reaching the stigma.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 65,
+    "q": "Anther wall, outside to inside: Epidermis → X → Middle layers → Tapetum Identify X.",
+    "opts": {
+      "A": "Endosperm",
+      "B": "Endothecium",
+      "C": "Exine",
+      "D": "Integument"
+    },
+    "answer": "B",
+    "correctText": "Endothecium",
+    "explanation": "Wall layers from outside in: epidermis, endothecium, middle layers, tapetum.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 66,
+    "q": "MMC (megaspore mother cell) → (meiosis I) → X → (meiosis II) → 4 megaspores X is a:",
+    "opts": {
+      "A": "Tetrad",
+      "B": "Zygote",
+      "C": "Dyad",
+      "D": "Proembryo"
+    },
+    "answer": "C",
+    "correctText": "Dyad",
+    "explanation": "Meiosis I gives two cells (a dyad). Meiosis II then gives four (a tetrad of megaspores).",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 67,
+    "q": "Functional megaspore → 2-nucleate → 4-nucleate → 8-nucleate stage The divisions shown are:",
+    "opts": {
+      "A": "Meiotic",
+      "B": "Free-nuclear mitotic",
+      "C": "Amitotic",
+      "D": "Reductional"
+    },
+    "answer": "B",
+    "correctText": "Free-nuclear mitotic",
+    "explanation": "Three successive free-nuclear mitoses (no wall formation) turn the megaspore into the 8-nucleate embryo sac.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 68,
+    "q": "In an ovule diagram, the label at the end opposite the micropyle is the:",
+    "opts": {
+      "A": "Hilum",
+      "B": "Funicle",
+      "C": "Chalaza",
+      "D": "Stigma"
+    },
+    "answer": "C",
+    "correctText": "Chalaza",
+    "explanation": "The chalaza is the basal end of the ovule, opposite the micropyle.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 69,
+    "q": "Zygote → Proembryo → X → Heart-shaped → Mature embryo Identify X.",
+    "opts": {
+      "A": "Globular",
+      "B": "Blastocyst",
+      "C": "Morula",
+      "D": "Tetrad"
+    },
+    "answer": "A",
+    "correctText": "Globular",
+    "explanation": "Dicot embryogeny: zygote, proembryo, globular, heart-shaped, mature embryo.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 70,
+    "q": "In a stamen diagram, the slender stalk supporting the anther is the:",
+    "opts": {
+      "A": "Style",
+      "B": "Funicle",
+      "C": "Filament",
+      "D": "Pedicel"
+    },
+    "answer": "C",
+    "correctText": "Filament",
+    "explanation": "The filament is the stalk of the stamen; the anther sits on top.",
+    "chapter": "Sexual Reproduction in Flowering Plants"
+  },
+  {
+    "n": 71,
+    "q": "Which connective tissue connects the ovary to the pelvic wall and uterus?",
+    "opts": {
+      "A": "Tendons",
+      "B": "Ligaments",
+      "C": "Cartilage",
+      "D": "Bone"
+    },
+    "answer": "B",
+    "correctText": "Ligaments",
+    "explanation": "Ligaments connect the ovary to the pelvic wall and uterus.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 72,
+    "q": "The testes are located in a pouch called the:",
+    "opts": {
+      "A": "Scrotum",
+      "B": "Prostate",
+      "C": "Urethra",
+      "D": "Epididymis"
+    },
+    "answer": "A",
+    "correctText": "Scrotum",
+    "explanation": "The scrotum keeps the testes 2–2.5°C below body temperature, which sperm production needs.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 73,
+    "q": "The approximate number of testicular lobules in each testis is:",
+    "opts": {
+      "A": "25",
+      "B": "100",
+      "C": "250",
+      "D": "1000"
+    },
+    "answer": "C",
+    "correctText": "250",
+    "explanation": "Each testis has about 250 lobules, each holding 1–3 seminiferous tubules.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 74,
+    "q": "Sperms are produced in the:",
+    "opts": {
+      "A": "Vas deferens",
+      "B": "Seminiferous tubules",
+      "C": "Seminal vesicles",
+      "D": "Urethra"
+    },
+    "answer": "B",
+    "correctText": "Seminiferous tubules",
+    "explanation": "Sperms are produced in the seminiferous tubules, which are lined with spermatogonia and Sertoli cells.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 75,
+    "q": "Which cells provide nutrition to the germ cells?",
+    "opts": {
+      "A": "Leydig cells",
+      "B": "Sertoli cells",
+      "C": "Granulosa cells",
+      "D": "Theca cells"
+    },
+    "answer": "B",
+    "correctText": "Sertoli cells",
+    "explanation": "Sertoli (nurse) cells nourish the germ cells.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 76,
+    "q": "Androgens are secreted by:",
+    "opts": {
+      "A": "Sertoli cells",
+      "B": "Spermatids",
+      "C": "Leydig cells",
+      "D": "Spermatogonia"
+    },
+    "answer": "C",
+    "correctText": "Leydig cells",
+    "explanation": "Leydig (interstitial) cells outside the tubules secrete androgens such as testosterone.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 77,
+    "q": "Which is a male accessory gland?",
+    "opts": {
+      "A": "Prostate",
+      "B": "Epididymis",
+      "C": "Rete testis",
+      "D": "Penis"
+    },
+    "answer": "A",
+    "correctText": "Prostate",
+    "explanation": "Accessory glands: prostate, seminal vesicles and bulbourethral glands. The epididymis is a duct.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 78,
+    "q": "Seminal plasma is rich in:",
+    "opts": {
+      "A": "Fructose",
+      "B": "Starch",
+      "C": "Glycogen",
+      "D": "Cellulose"
+    },
+    "answer": "A",
+    "correctText": "Fructose",
+    "explanation": "Seminal plasma is rich in fructose (energy for sperm), calcium and enzymes.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 79,
+    "q": "The finger-like projections of the infundibulum are:",
+    "opts": {
+      "A": "Villi",
+      "B": "Fimbriae",
+      "C": "Cilia",
+      "D": "Alveoli"
+    },
+    "answer": "B",
+    "correctText": "Fimbriae",
+    "explanation": "Fimbriae are finger-like projections of the infundibulum that help collect the ovum.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 80,
+    "q": "The muscular middle layer of the uterus is the:",
+    "opts": {
+      "A": "Perimetrium",
+      "B": "Endometrium",
+      "C": "Myometrium",
+      "D": "Epithelium"
+    },
+    "answer": "C",
+    "correctText": "Myometrium",
+    "explanation": "The myometrium is the thick smooth-muscle layer; it contracts strongly during childbirth.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 81,
+    "q": "Milk is secreted by cells of the:",
+    "opts": {
+      "A": "Alveoli",
+      "B": "Lactiferous duct",
+      "C": "Mammary ampulla",
+      "D": "Mammary duct"
+    },
+    "answer": "A",
+    "correctText": "Alveoli",
+    "explanation": "Alveolar cells secrete milk into the alveolar cavities.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 82,
+    "q": "Transformation of spermatids into sperms is called:",
+    "opts": {
+      "A": "Spermiation",
+      "B": "Spermiogenesis",
+      "C": "Insemination",
+      "D": "Cleavage"
+    },
+    "answer": "B",
+    "correctText": "Spermiogenesis",
+    "explanation": "Spermiogenesis is spermatid to sperm. Spermiation is release of sperm into the tubule lumen.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 83,
+    "q": "The number of chromosomes in a human secondary spermatocyte is:",
+    "opts": {
+      "A": "22",
+      "B": "23",
+      "C": "44",
+      "D": "46"
+    },
+    "answer": "B",
+    "correctText": "23",
+    "explanation": "A primary spermatocyte (46) undergoes meiosis I to give secondary spermatocytes with 23 chromosomes.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 84,
+    "q": "GnRH is released by the:",
+    "opts": {
+      "A": "Hypothalamus",
+      "B": "Testis",
+      "C": "Ovary",
+      "D": "Placenta"
+    },
+    "answer": "A",
+    "correctText": "Hypothalamus",
+    "explanation": "The hypothalamus releases GnRH, which acts on the anterior pituitary to release LH and FSH.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 85,
+    "q": "LH in males acts mainly on:",
+    "opts": {
+      "A": "Sertoli cells",
+      "B": "Leydig cells",
+      "C": "Prostate",
+      "D": "Epididymis"
+    },
+    "answer": "B",
+    "correctText": "Leydig cells",
+    "explanation": "LH acts on Leydig cells to secrete androgens. FSH acts on Sertoli cells.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 86,
+    "q": "The cap-like structure on the sperm head is the:",
+    "opts": {
+      "A": "Centrosome",
+      "B": "Acrosome",
+      "C": "Middle piece",
+      "D": "Antrum"
+    },
+    "answer": "B",
+    "correctText": "Acrosome",
+    "explanation": "The acrosome is a cap of hydrolytic enzymes that helps the sperm penetrate the ovum.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 87,
+    "q": "In which follicle does the primary oocyte complete meiosis I?",
+    "opts": {
+      "A": "Primary",
+      "B": "Secondary",
+      "C": "Tertiary",
+      "D": "Corpus luteum"
+    },
+    "answer": "C",
+    "correctText": "Tertiary",
+    "explanation": "The primary oocyte completes meiosis I inside the tertiary follicle, forming a secondary oocyte and first polar body.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 88,
+    "q": "The first menstruation is called:",
+    "opts": {
+      "A": "Menopause",
+      "B": "Menarche",
+      "C": "Ovulation",
+      "D": "Parturition"
+    },
+    "answer": "B",
+    "correctText": "Menarche",
+    "explanation": "Menarche is the first menstruation, at puberty. Menopause is its permanent stopping.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 89,
+    "q": "Which hormone surge induces ovulation?",
+    "opts": {
+      "A": "LH",
+      "B": "Oxytocin",
+      "C": "Relaxin",
+      "D": "Prolactin"
+    },
+    "answer": "A",
+    "correctText": "LH",
+    "explanation": "The mid-cycle LH surge (with FSH) induces ovulation.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 90,
+    "q": "The corpus luteum mainly secretes:",
+    "opts": {
+      "A": "FSH",
+      "B": "Progesterone",
+      "C": "GnRH",
+      "D": "Oxytocin"
+    },
+    "answer": "B",
+    "correctText": "Progesterone",
+    "explanation": "The corpus luteum secretes progesterone, which maintains the endometrium.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 91,
+    "q": "Fertilisation in humans normally occurs in the:",
+    "opts": {
+      "A": "Uterus",
+      "B": "Cervix",
+      "C": "Ampullary region",
+      "D": "Vagina"
+    },
+    "answer": "C",
+    "correctText": "Ampullary region",
+    "explanation": "Fertilisation occurs in the ampullary-isthmic junction of the fallopian tube.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 92,
+    "q": "The embryo with 8 to 16 blastomeres is called a:",
+    "opts": {
+      "A": "Morula",
+      "B": "Zygote",
+      "C": "Foetus",
+      "D": "Blastocyst"
+    },
+    "answer": "A",
+    "correctText": "Morula",
+    "explanation": "The embryo with 8–16 blastomeres is the morula.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 93,
+    "q": "Which hormone is produced in women only during pregnancy?",
+    "opts": {
+      "A": "Estrogen",
+      "B": "hCG",
+      "C": "Thyroxine",
+      "D": "Cortisol"
+    },
+    "answer": "B",
+    "correctText": "hCG",
+    "explanation": "hCG is made by the placenta only during pregnancy (hPL and relaxin too). Estrogen and others are also made in non-pregnant women.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 94,
+    "q": "Foetal ejection reflex in a human female triggers the release of which hormone?",
+    "opts": {
+      "A": "Oxytocin from foetal pituitary gland",
+      "B": "hCG from placenta",
+      "C": "Progesterone from corpus luteum",
+      "D": "Oxytocin from maternal pituitary gland"
+    },
+    "answer": "D",
+    "correctText": "Oxytocin from maternal pituitary gland",
+    "explanation": "Foetal ejection reflex makes the maternal pituitary release oxytocin, which strengthens uterine contractions.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 95,
+    "q": "A (Assertion): The testes lie outside the abdominal cavity. R (Reason): Spermatogenesis needs a temperature lower than normal body temperature.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "The scrotum keeps the testes cooler, and spermatogenesis needs a lower temperature. R explains A.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 96,
+    "q": "A (Assertion): Not all copulations lead to pregnancy. R (Reason): The ovum and sperms must reach the site of fertilisation simultaneously for fertilisation.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Gametes must reach the ampulla together, and that does not always happen. R explains A.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 97,
+    "q": "A (Assertion): Only one sperm normally fertilises an ovum. R (Reason): Changes in the ovum's membrane block additional sperms.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "After one sperm enters, the ovum's membrane changes and blocks other sperms (polyspermy block). R explains A.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 98,
+    "q": "A (Assertion): The mother's gamete determines the sex of the baby. R (Reason): All human ova carry an X chromosome.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "D",
+    "correctText": "A is false, R is true",
+    "explanation": "A is false: the father's sperm (X or Y) decides sex. R is true, since all ova carry X.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 99,
+    "q": "A (Assertion): Colostrum is important for the newborn. R (Reason): It contains several antibodies.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Colostrum is rich in antibodies (IgA) that give the newborn passive immunity. R explains A.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 100,
+    "q": "The enlarged end of the penis is called the _____",
+    "opts": {
+      "A": "glans penis",
+      "B": "cervical canal",
+      "C": "antrum",
+      "D": "spermiation"
+    },
+    "answer": "A",
+    "correctText": "glans penis",
+    "explanation": "The glans penis is the enlarged end of the penis, covered by the foreskin.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 101,
+    "q": "The cavity of the cervix is called the _____",
+    "opts": {
+      "A": "cervical canal",
+      "B": "glans penis",
+      "C": "antrum",
+      "D": "spermiation"
+    },
+    "answer": "A",
+    "correctText": "cervical canal",
+    "explanation": "The cervical canal and vagina together form the birth canal.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 102,
+    "q": "The fluid-filled cavity of a tertiary follicle is the _____",
+    "opts": {
+      "A": "antrum",
+      "B": "cervical canal",
+      "C": "spermiation",
+      "D": "glans penis"
+    },
+    "answer": "A",
+    "correctText": "antrum",
+    "explanation": "The antrum is the fluid-filled cavity of the tertiary follicle.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 103,
+    "q": "The release of sperms from the seminiferous tubules is called _____",
+    "opts": {
+      "A": "spermiation",
+      "B": "antrum",
+      "C": "menopause",
+      "D": "cervical canal"
+    },
+    "answer": "A",
+    "correctText": "spermiation",
+    "explanation": "Spermiation is the release of sperms from the seminiferous tubules.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 104,
+    "q": "The permanent stopping of menstrual cycles around 50 years of age is _____",
+    "opts": {
+      "A": "menopause",
+      "B": "spermiation",
+      "C": "implantation",
+      "D": "antrum"
+    },
+    "answer": "A",
+    "correctText": "menopause",
+    "explanation": "Menstrual cycles stop permanently around 50 years of age.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 105,
+    "q": "The attachment and embedding of the blastocyst in the endometrium is called _____",
+    "opts": {
+      "A": "implantation",
+      "B": "menopause",
+      "C": "chorionic villi",
+      "D": "spermiation"
+    },
+    "answer": "A",
+    "correctText": "implantation",
+    "explanation": "The blastocyst attaches to and embeds in the endometrium (implantation).",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 106,
+    "q": "The finger-like projections on the trophoblast after implantation are _____",
+    "opts": {
+      "A": "chorionic villi",
+      "B": "implantation",
+      "C": "placenta",
+      "D": "menopause"
+    },
+    "answer": "A",
+    "correctText": "chorionic villi",
+    "explanation": "These finger-like projections interlock with the uterine tissue and form the placenta.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 107,
+    "q": "The organ connecting the foetus with the uterine wall is the _____",
+    "opts": {
+      "A": "Placenta",
+      "B": "chorionic villi",
+      "C": "False",
+      "D": "implantation"
+    },
+    "answer": "A",
+    "correctText": "Placenta",
+    "explanation": "The placenta links foetus and uterine wall for exchange of nutrients, gases and wastes.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 108,
+    "q": "Oogonia continue to be formed after birth.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Oogonia form only during foetal life. No new oogonia form after birth.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 109,
+    "q": "The first meiotic division of the primary oocyte is unequal.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Division is unequal: one large secondary oocyte and one tiny first polar body.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 110,
+    "q": "The middle piece of a sperm contains numerous mitochondria.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "The mitochondria in the middle piece supply the energy for tail movement.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 111,
+    "q": "Presence of the hymen is a reliable indicator of virginity.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "The hymen can tear through sports, tampon use or other causes, and may be absent. It is not a reliable indicator.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 112,
+    "q": "Menstruation occurs during pregnancy.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Menstruation stops during pregnancy because the endometrium is retained.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 113,
+    "q": "The secondary oocyte completes meiosis II after sperm entry is initiated.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "The secondary oocyte (arrested at metaphase II) completes meiosis II only after sperm entry, forming the ovum and second polar body.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 114,
+    "q": "The human heart forms after about one month of pregnancy.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "The heart is formed by the end of the first month of pregnancy.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 115,
+    "q": "Match Column I with Column II: P. Leydig cells 1. Motility Q. Sertoli cells 2. Enzymes R. Acrosome 3. Androgens S. Sperm tail 4. Nutrition",
+    "opts": {
+      "A": "P4 Q3 R1 S2",
+      "B": "P3 Q4 R2 S1",
+      "C": "P2 Q1 R3 S4",
+      "D": "P1 Q2 R4 S3"
+    },
+    "answer": "B",
+    "correctText": "P3 Q4 R2 S1",
+    "explanation": "Leydig cells → Androgens ; Sertoli cells → Nutrition ; Acrosome → Enzymes ; Sperm tail → Motility Leydig cells secrete androgens, Sertoli cells give nutrition, the acrosome holds enzymes, and the tail gives motility.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 116,
+    "q": "Match Column I with Column II: P. Menstrual phase 1. Release of ovum Q. Follicular phase 2. Corpus luteum activity R. Ovulatory phase 3. Bleeding S. Luteal phase 4. Endometrial proliferation",
+    "opts": {
+      "A": "P3 Q4 R1 S2",
+      "B": "P4 Q3 R2 S1",
+      "C": "P1 Q2 R3 S4",
+      "D": "P2 Q1 R4 S3"
+    },
+    "answer": "A",
+    "correctText": "P3 Q4 R1 S2",
+    "explanation": "Menstrual phase → Bleeding ; Follicular phase → Endometrial proliferation ; Ovulatory phase → Release of ovum ; Luteal phase → Corpus luteum activity Menstrual phase is bleeding, follicular is endometrial proliferation, ovulatory is release of ovum, luteal is corpus luteum activity.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 117,
+    "q": "Match Column I with Column II: P. Second month 1. First foetal movements Q. 12 weeks 2. Eyelids separate R. Fifth month 3. Limbs and digits develop S. 24 weeks 4. Most major organ systems formed",
+    "opts": {
+      "A": "P1 Q2 R3 S4",
+      "B": "P2 Q3 R4 S1",
+      "C": "P3 Q4 R1 S2",
+      "D": "P4 Q1 R2 S3"
+    },
+    "answer": "C",
+    "correctText": "P3 Q4 R1 S2",
+    "explanation": "Second month → Limbs and digits develop ; 12 weeks → Most major organ systems formed ; Fifth month → First foetal movements ; 24 weeks → Eyelids separate Second month: limbs and digits; 12 weeks: major organ systems; fifth month: first movements; 24 weeks: eyelids separate. Statement-Based and Correct / Incorrect",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 118,
+    "q": "(i) Corpus luteum secretes progesterone. (ii) Only FSH attains a peak level in the middle of the cycle. (iii) LH surge induces rupture of Graafian follicle. (iv) Luteal phase is also called proliferative phase. Which option is right?",
+    "opts": {
+      "A": "Only (ii) is correct",
+      "B": "(i) and (iii) are correct",
+      "C": "Only (iv) is correct",
+      "D": "(ii) and (iv) are correct"
+    },
+    "answer": "B",
+    "correctText": "(i) and (iii) are correct",
+    "explanation": "(i) true; (iii) true. (ii) is wrong because both FSH and LH peak; (iv) is wrong because the luteal phase is the secretory phase.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 119,
+    "q": "I. Spermatogenesis begins at puberty. II. Oogenesis begins during embryonic development.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "C",
+    "correctText": "Both are correct",
+    "explanation": "Spermatogenesis begins at puberty, while oogenesis begins in the embryo (primary oocytes form before birth).",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 120,
+    "q": "I. The trophoblast forms the embryo proper. II. The inner cell mass attaches first to the endometrium.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "D",
+    "correctText": "Both are incorrect",
+    "explanation": "The inner cell mass forms the embryo, and the trophoblast attaches to the endometrium. Both statements are reversed.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 121,
+    "q": "Select the INCORRECT statement about the placenta.",
+    "opts": {
+      "A": "It supplies oxygen to the embryo",
+      "B": "It removes waste",
+      "C": "It acts as an endocrine tissue",
+      "D": "It produces ova"
+    },
+    "answer": "D",
+    "correctText": "It produces ova",
+    "explanation": "The placenta supplies oxygen, removes waste and secretes hormones. Ova are produced by the ovary.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 122,
+    "q": "Select the CORRECT statement about the endometrium.",
+    "opts": {
+      "A": "It is the outermost layer",
+      "B": "It undergoes cyclical changes",
+      "C": "It is mainly smooth muscle",
+      "D": "It lines the vagina"
+    },
+    "answer": "B",
+    "correctText": "It undergoes cyclical changes",
+    "explanation": "The endometrium is the inner glandular lining of the uterus and changes cyclically.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 123,
+    "q": "Select the INCORRECT statement about human sperm.",
+    "opts": {
+      "A": "Its nucleus is haploid",
+      "B": "It has a middle piece",
+      "C": "Its head contains a diploid nucleus",
+      "D": "Its tail helps movement"
+    },
+    "answer": "C",
+    "correctText": "Its head contains a diploid nucleus",
+    "explanation": "The sperm head has a haploid nucleus, so a diploid nucleus is incorrect.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 124,
+    "q": "Which hormones are active during the ovulatory phase of the menstrual cycle in a normal human female?",
+    "opts": {
+      "A": "FSH and LH",
+      "B": "LH and Progesterone",
+      "C": "FSH and Progesterone",
+      "D": "Estrogen and Progesterone"
+    },
+    "answer": "A",
+    "correctText": "FSH and LH",
+    "explanation": "The mid-cycle surges of LH and FSH trigger ovulation.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 125,
+    "q": "Formation of gametes in the primary sex organs.",
+    "opts": {
+      "A": "gametogenesis",
+      "B": "insemination",
+      "C": "cleavage",
+      "D": "ovulation"
+    },
+    "answer": "A",
+    "correctText": "gametogenesis",
+    "explanation": "Formation of gametes in the testes and ovaries is gametogenesis.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 126,
+    "q": "Transfer of sperms into the female genital tract.",
+    "opts": {
+      "A": "insemination",
+      "B": "gametogenesis",
+      "C": "cleavage",
+      "D": "ovulation"
+    },
+    "answer": "A",
+    "correctText": "insemination",
+    "explanation": "Insemination is the transfer of sperms into the female genital tract.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 127,
+    "q": "Mitotic divisions of the zygote as it moves towards the uterus.",
+    "opts": {
+      "A": "cleavage",
+      "B": "insemination",
+      "C": "ovulation",
+      "D": "gametogenesis"
+    },
+    "answer": "A",
+    "correctText": "cleavage",
+    "explanation": "Rapid mitotic divisions of the zygote are cleavage, forming blastomeres.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 128,
+    "q": "Release of the secondary oocyte from the Graafian follicle.",
+    "opts": {
+      "A": "ovulation",
+      "B": "cleavage",
+      "C": "parturition",
+      "D": "insemination"
+    },
+    "answer": "A",
+    "correctText": "ovulation",
+    "explanation": "Ovulation is release of the secondary oocyte from the Graafian follicle.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 129,
+    "q": "Process of delivery of the foetus.",
+    "opts": {
+      "A": "parturition",
+      "B": "ovulation",
+      "C": "foetal ejection reflex",
+      "D": "cleavage"
+    },
+    "answer": "A",
+    "correctText": "parturition",
+    "explanation": "Parturition is the delivery of the foetus.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 130,
+    "q": "Mild uterine contractions triggered by signals from the foetus and placenta.",
+    "opts": {
+      "A": "foetal ejection reflex",
+      "B": "parturition",
+      "C": "zona pellucida",
+      "D": "ovulation"
+    },
+    "answer": "A",
+    "correctText": "foetal ejection reflex",
+    "explanation": "Mild contractions started by foetal and placental signals begin the foetal ejection reflex.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 131,
+    "q": "The new membrane formed around the secondary oocyte.",
+    "opts": {
+      "A": "Zona pellucida",
+      "B": "foetal ejection reflex",
+      "C": "parturition",
+      "D": "ovulation"
+    },
+    "answer": "A",
+    "correctText": "Zona pellucida",
+    "explanation": "The zona pellucida is the new membrane around the secondary oocyte.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 132,
+    "q": "Seminiferous tubules → Rete testis → X → Epididymis → Vas deferens X is:",
+    "opts": {
+      "A": "Urethra",
+      "B": "Vasa efferentia",
+      "C": "Ejaculatory duct",
+      "D": "Seminal vesicle"
+    },
+    "answer": "B",
+    "correctText": "Vasa efferentia",
+    "explanation": "Path: seminiferous tubules, rete testis, vasa efferentia, epididymis, vas deferens.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 133,
+    "q": "Spermatogonia → Primary spermatocyte → X → Spermatids → Sperms Identify X.",
+    "opts": {
+      "A": "Secondary spermatocytes",
+      "B": "Polar bodies",
+      "C": "Oogonia",
+      "D": "Blastomeres"
+    },
+    "answer": "A",
+    "correctText": "Secondary spermatocytes",
+    "explanation": "A primary spermatocyte divides by meiosis I into secondary spermatocytes (n).",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 134,
+    "q": "Oogonia → Primary oocyte → Secondary oocyte + X X is the:",
+    "opts": {
+      "A": "Ootid",
+      "B": "First polar body",
+      "C": "Zygote",
+      "D": "Second polar body"
+    },
+    "answer": "B",
+    "correctText": "First polar body",
+    "explanation": "Meiosis I of the primary oocyte gives a secondary oocyte and a first polar body.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 135,
+    "q": "Primary follicle → Secondary follicle → X → Graafian follicle Identify X.",
+    "opts": {
+      "A": "Corpus luteum",
+      "B": "Tertiary follicle",
+      "C": "Blastocyst",
+      "D": "Morula"
+    },
+    "answer": "B",
+    "correctText": "Tertiary follicle",
+    "explanation": "Follicle order: primary, secondary, tertiary, Graafian.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 136,
+    "q": "Oviduct from ovary to uterus: Infundibulum → X → Isthmus X is:",
+    "opts": {
+      "A": "Cervix",
+      "B": "Fimbriae",
+      "C": "Ampulla",
+      "D": "Vagina"
+    },
+    "answer": "C",
+    "correctText": "Ampulla",
+    "explanation": "The oviduct order is infundibulum, ampulla, isthmus, then uterus.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 137,
+    "q": "Milk path: Alveoli → Mammary tubules → X → Mammary ampulla → Lactiferous duct X is:",
+    "opts": {
+      "A": "Mammary duct",
+      "B": "Rete duct",
+      "C": "Oviduct",
+      "D": "Urethra"
+    },
+    "answer": "A",
+    "correctText": "Mammary duct",
+    "explanation": "Milk path: alveoli, mammary tubules, mammary duct, mammary ampulla, lactiferous duct.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 138,
+    "q": "Zygote → Morula → X → Implantation Identify X.",
+    "opts": {
+      "A": "Gastrula",
+      "B": "Blastocyst",
+      "C": "Foetus",
+      "D": "Oocyte"
+    },
+    "answer": "B",
+    "correctText": "Blastocyst",
+    "explanation": "Zygote, morula, blastocyst, then implantation.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 139,
+    "q": "In a labelled Graafian follicle, the cell released at ovulation is the:",
+    "opts": {
+      "A": "Oogonium",
+      "B": "Primary oocyte",
+      "C": "Secondary oocyte",
+      "D": "Spermatid"
+    },
+    "answer": "C",
+    "correctText": "Secondary oocyte",
+    "explanation": "A secondary oocyte (arrested at metaphase II) is released at ovulation.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 140,
+    "q": "In a male system diagram, the duct passing through the penis is the:",
+    "opts": {
+      "A": "Urethra",
+      "B": "Vas deferens",
+      "C": "Epididymis",
+      "D": "Rete testis"
+    },
+    "answer": "A",
+    "correctText": "Urethra",
+    "explanation": "The urethra runs through the penis and carries both urine and semen.",
+    "chapter": "Human Reproduction"
+  },
+  {
+    "n": 141,
+    "q": "Which of these relate to Nirodh? (i) Prevents STIs (ii) Phagocytosis of sperms (iii) Male contraceptive device (iv) Chemical barrier (v) Changes in cervical mucus. Choose the correct set.",
+    "opts": {
+      "A": "(i), (ii), (iv)",
+      "B": "(i) and (iii)",
+      "C": "(i), (ii), (v)",
+      "D": "(ii) and (iv)"
+    },
+    "answer": "B",
+    "correctText": "(i) and (iii)",
+    "explanation": "Nirodh is a male condom: a barrier device that also protects against STIs. The other points relate to IUDs or spermicides.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 142,
+    "q": "Family planning programmes in India began in:",
+    "opts": {
+      "A": "1947",
+      "B": "1951",
+      "C": "1971",
+      "D": "2011"
+    },
+    "answer": "B",
+    "correctText": "1951",
+    "explanation": "India started family planning programmes in 1951, the first country to do so.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 143,
+    "q": "RCH stands for:",
+    "opts": {
+      "A": "Reproductive and Child Health Care",
+      "B": "Rural Child Hospital",
+      "C": "Reproductive Cell Hormone",
+      "D": "Regional Community Health"
+    },
+    "answer": "A",
+    "correctText": "Reproductive and Child Health Care",
+    "explanation": "RCH is Reproductive and Child Health Care.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 144,
+    "q": "Saheli was developed at:",
+    "opts": {
+      "A": "CDRI, Lucknow",
+      "B": "AIIMS, Delhi",
+      "C": "IISc, Bengaluru",
+      "D": "NIV, Pune"
+    },
+    "answer": "A",
+    "correctText": "CDRI, Lucknow",
+    "explanation": "Saheli, a non-steroidal pill, was developed at CDRI, Lucknow.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 145,
+    "q": "The legal marriageable age for females stated in NCERT is:",
+    "opts": {
+      "A": "16",
+      "B": "18",
+      "C": "21",
+      "D": "25"
+    },
+    "answer": "B",
+    "correctText": "18",
+    "explanation": "The legal marriageable age is 18 years for females and 21 for males.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 146,
+    "q": "Which is a natural method of contraception?",
+    "opts": {
+      "A": "Condom",
+      "B": "CuT",
+      "C": "Periodic abstinence",
+      "D": "Implant"
+    },
+    "answer": "C",
+    "correctText": "Periodic abstinence",
+    "explanation": "Periodic abstinence is a natural method. Condom is barrier, CuT is an IUD, implant is hormonal.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 147,
+    "q": "Which is a non-medicated IUD?",
+    "opts": {
+      "A": "Lippes loop",
+      "B": "CuT",
+      "C": "Multiload 375",
+      "D": "LNG-20"
+    },
+    "answer": "A",
+    "correctText": "Lippes loop",
+    "explanation": "Lippes loop is a non-medicated IUD. CuT and Multiload release copper; LNG-20 and Progestasert release hormones.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 148,
+    "q": "Which is a copper-releasing IUD?",
+    "opts": {
+      "A": "Progestasert",
+      "B": "Multiload 375",
+      "C": "LNG-20",
+      "D": "Lippes loop"
+    },
+    "answer": "B",
+    "correctText": "Multiload 375",
+    "explanation": "Multiload 375 is a copper-releasing IUD.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 149,
+    "q": "Which is a hormone-releasing IUD?",
+    "opts": {
+      "A": "Cu7",
+      "B": "CuT",
+      "C": "Progestasert",
+      "D": "Lippes loop"
+    },
+    "answer": "C",
+    "correctText": "Progestasert",
+    "explanation": "Progestasert is a hormone-releasing IUD, and Cu7 and CuT are copper-releasing.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 150,
+    "q": "Saheli is taken:",
+    "opts": {
+      "A": "Daily",
+      "B": "Once a week",
+      "C": "Once a year",
+      "D": "Once in five years"
+    },
+    "answer": "B",
+    "correctText": "Once a week",
+    "explanation": "Saheli is taken once a week (after an initial schedule).",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 151,
+    "q": "The sterilisation procedure in males is:",
+    "opts": {
+      "A": "Tubectomy",
+      "B": "Vasectomy",
+      "C": "MTP",
+      "D": "Amniocentesis"
+    },
+    "answer": "B",
+    "correctText": "Vasectomy",
+    "explanation": "Vasectomy is male sterilisation, while tubectomy is female.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 152,
+    "q": "MTP was legalised in India in:",
+    "opts": {
+      "A": "1951",
+      "B": "1961",
+      "C": "1971",
+      "D": "1991"
+    },
+    "answer": "C",
+    "correctText": "1971",
+    "explanation": "The MTP Act came in 1971.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 153,
+    "q": "MTP is considered relatively safe up to:",
+    "opts": {
+      "A": "12 weeks",
+      "B": "24 weeks",
+      "C": "30 weeks",
+      "D": "36 weeks"
+    },
+    "answer": "A",
+    "correctText": "12 weeks",
+    "explanation": "MTP is relatively safe in the first trimester, up to 12 weeks.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 154,
+    "q": "Which of the following sexually transmitted diseases is NOT caused by a virus?",
+    "opts": {
+      "A": "Genital herpes",
+      "B": "Gonorrhoea",
+      "C": "Genital warts",
+      "D": "Hepatitis-B"
+    },
+    "answer": "B",
+    "correctText": "Gonorrhoea",
+    "explanation": "Gonorrhoea is bacterial. The others are viral.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 155,
+    "q": "Which STI is completely curable if detected early and treated properly?",
+    "opts": {
+      "A": "Genital herpes",
+      "B": "HIV infection",
+      "C": "Hepatitis-B",
+      "D": "Gonorrhoea"
+    },
+    "answer": "D",
+    "correctText": "Gonorrhoea",
+    "explanation": "Gonorrhoea, being bacterial, can be cured with antibiotics if detected early. Viral STIs are not fully curable.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 156,
+    "q": "In ZIFT, the zygote is transferred into the:",
+    "opts": {
+      "A": "Vagina",
+      "B": "Fallopian tube",
+      "C": "Ovary",
+      "D": "Cervix"
+    },
+    "answer": "B",
+    "correctText": "Fallopian tube",
+    "explanation": "In ZIFT the zygote (up to 8 blastomeres) is transferred into the fallopian tube.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 157,
+    "q": "Direct injection of a sperm into an ovum is called:",
+    "opts": {
+      "A": "GIFT",
+      "B": "IUI",
+      "C": "ICSI",
+      "D": "ZIFT"
+    },
+    "answer": "C",
+    "correctText": "ICSI",
+    "explanation": "In ICSI a single sperm is injected directly into the ovum.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 158,
+    "q": "For a male with a very low sperm count, a suitable technique is:",
+    "opts": {
+      "A": "Tubectomy",
+      "B": "Artificial insemination",
+      "C": "MTP",
+      "D": "Amniocentesis"
+    },
+    "answer": "B",
+    "correctText": "Artificial insemination",
+    "explanation": "Artificial insemination (IUI or AI) places the semen into the female tract.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 159,
+    "q": "For blocked fallopian tubes with normal eggs and sperms, a suitable method is:",
+    "opts": {
+      "A": "IVF followed by embryo transfer into the uterus",
+      "B": "Periodic abstinence",
+      "C": "Vasectomy",
+      "D": "IUD insertion"
+    },
+    "answer": "A",
+    "correctText": "IVF followed by embryo transfer into the uterus",
+    "explanation": "IVF followed by embryo transfer bypasses the blocked tubes.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 160,
+    "q": "A (Assertion): Amniocentesis for sex determination is banned. R (Reason): The ban helps check female foeticide.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Sex-determination tests are banned to prevent female foeticide. R explains A.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 161,
+    "q": "A (Assertion): Condom use helps protect against STIs. R (Reason): Condoms form a physical barrier during coitus.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Condoms form a physical barrier, which protects against STIs. R explains A.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 162,
+    "q": "A (Assertion): Surgical methods are considered terminal methods. R (Reason): Their reversibility is very poor.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Surgical methods are terminal because reversal is poor. R explains A.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 163,
+    "q": "A (Assertion): STIs in females may remain undetected for long. R (Reason): Infected females are often asymptomatic.",
+    "opts": {
+      "A": "Both A and R are true; R correctly explains A",
+      "B": "Both A and R are true; R does NOT explain A",
+      "C": "A is true, R is false",
+      "D": "A is false, R is true"
+    },
+    "answer": "A",
+    "correctText": "Both A and R are true; R correctly explains A",
+    "explanation": "Females are often asymptomatic, so STIs may go undetected. R explains A.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 164,
+    "q": "WHO defines reproductive health as total well-being in physical, emotional, behavioural and _____ aspects.",
+    "opts": {
+      "A": "social",
+      "B": "interruptus",
+      "C": "amenorrhoea",
+      "D": "fertilising"
+    },
+    "answer": "A",
+    "correctText": "social",
+    "explanation": "WHO defines reproductive health as total well-being in physical, emotional, behavioural and social aspects.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 165,
+    "q": "Withdrawal before ejaculation is also called coitus _____",
+    "opts": {
+      "A": "interruptus",
+      "B": "social",
+      "C": "amenorrhoea",
+      "D": "fertilising"
+    },
+    "answer": "A",
+    "correctText": "interruptus",
+    "explanation": "Coitus interruptus is withdrawal before ejaculation.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 166,
+    "q": "Absence of menstruation during intense breast-feeding is called lactational _____",
+    "opts": {
+      "A": "amenorrhoea",
+      "B": "interruptus",
+      "C": "fertilising",
+      "D": "social"
+    },
+    "answer": "A",
+    "correctText": "amenorrhoea",
+    "explanation": "Lactational amenorrhoea is the absence of menstruation during intense breast-feeding.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 167,
+    "q": "Copper ions suppress sperm motility and _____ capacity.",
+    "opts": {
+      "A": "fertilising",
+      "B": "amenorrhoea",
+      "C": "pelvic inflammatory diseases",
+      "D": "interruptus"
+    },
+    "answer": "A",
+    "correctText": "fertilising",
+    "explanation": "Copper ions from IUDs reduce sperm motility and fertilising capacity.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 168,
+    "q": "PID stands for _____",
+    "opts": {
+      "A": "pelvic inflammatory diseases",
+      "B": "fertilising",
+      "C": "assisted reproductive technologies",
+      "D": "amenorrhoea"
+    },
+    "answer": "A",
+    "correctText": "pelvic inflammatory diseases",
+    "explanation": "PID is a complication of untreated STIs and can cause infertility.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 169,
+    "q": "ART stands for _____",
+    "opts": {
+      "A": "assisted reproductive technologies",
+      "B": "pelvic inflammatory diseases",
+      "C": "in vitro",
+      "D": "fertilising"
+    },
+    "answer": "A",
+    "correctText": "assisted reproductive technologies",
+    "explanation": "ART stands for assisted reproductive technologies.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 170,
+    "q": "Fertilisation outside the body in simulated conditions is called _____ fertilisation.",
+    "opts": {
+      "A": "In vitro",
+      "B": "assisted reproductive technologies",
+      "C": "True",
+      "D": "pelvic inflammatory diseases"
+    },
+    "answer": "A",
+    "correctText": "In vitro",
+    "explanation": "Fertilisation outside the body is in vitro fertilisation (IVF).",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 171,
+    "q": "Sex education in schools can help remove misconceptions.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Sex education helps remove myths and promote safe, informed behaviour.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 172,
+    "q": "The fertile period is taken as day 1 to day 5 of the menstrual cycle.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "The fertile period is around ovulation (about day 10 to 17), not days 1–5.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 173,
+    "q": "Diaphragms and cervical caps are reusable barriers.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Diaphragms, cervical caps and vaults are reusable barriers.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 174,
+    "q": "Oral pills can inhibit ovulation.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Oral pills inhibit ovulation and implantation and alter cervical mucus.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 175,
+    "q": "Emergency contraceptives are effective if used within 72 hours of coitus.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "A",
+    "correctText": "True",
+    "explanation": "Emergency contraceptives work if used within 72 hours of coitus.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 176,
+    "q": "All STIs are completely curable.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Bacterial STIs are curable, but viral ones like HIV and herpes are not fully curable.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 177,
+    "q": "Infertility is always due to a problem in the female partner.",
+    "opts": {
+      "A": "True",
+      "B": "False"
+    },
+    "answer": "B",
+    "correctText": "False",
+    "explanation": "Infertility can arise from the male, the female, or both.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 178,
+    "q": "Match Column I with Column II: P. Condom 1. Surgical Q. CuT 2. Oral R. Pill 3. Barrier S. Tubectomy 4. IUD",
+    "opts": {
+      "A": "P3 Q4 R2 S1",
+      "B": "P4 Q3 R1 S2",
+      "C": "P1 Q2 R3 S4",
+      "D": "P2 Q1 R4 S3"
+    },
+    "answer": "A",
+    "correctText": "P3 Q4 R2 S1",
+    "explanation": "Condom → Barrier ; CuT → IUD ; Pill → Oral ; Tubectomy → Surgical Condom is a barrier, CuT is an IUD, pill is oral, and tubectomy is surgical.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 179,
+    "q": "Match Column I with Column II: P. ZIFT 1. Sperm injected into ovum Q. GIFT 2. Zygote transfer R. IUI 3. Semen introduced into uterus S. ICSI 4. Gamete transfer",
+    "opts": {
+      "A": "P1 Q3 R2 S4",
+      "B": "P2 Q4 R3 S1",
+      "C": "P4 Q2 R1 S3",
+      "D": "P3 Q1 R4 S2"
+    },
+    "answer": "B",
+    "correctText": "P2 Q4 R3 S1",
+    "explanation": "ZIFT → Zygote transfer ; GIFT → Gamete transfer ; IUI → Semen introduced into uterus ; ICSI → Sperm injected into ovum ZIFT is zygote transfer, GIFT is gamete transfer, IUI is semen into the uterus, and ICSI is sperm injected into an ovum. Statement-Based and Correct / Incorrect",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 180,
+    "q": "I. Hepatitis-B can spread through shared needles. II. HIV can pass from an infected mother to the foetus.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "C",
+    "correctText": "Both are correct",
+    "explanation": "Hepatitis-B and HIV spread through shared needles, and HIV can pass from mother to foetus. Both statements are correct.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 181,
+    "q": "I. Implants are placed under the skin. II. Their effective period is shorter than that of pills.",
+    "opts": {
+      "A": "Only I is correct",
+      "B": "Only II is correct",
+      "C": "Both are correct",
+      "D": "Both are incorrect"
+    },
+    "answer": "A",
+    "correctText": "Only I is correct",
+    "explanation": "Implants go under the skin and last longer than pills, so statement II is wrong.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 182,
+    "q": "Select the INCORRECT statement about an ideal contraceptive.",
+    "opts": {
+      "A": "It is user-friendly",
+      "B": "It is reversible",
+      "C": "It is effective",
+      "D": "It interferes with sexual drive"
+    },
+    "answer": "D",
+    "correctText": "It interferes with sexual drive",
+    "explanation": "An ideal contraceptive should not interfere with sexual drive.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 183,
+    "q": "Select the CORRECT statement about amniocentesis.",
+    "opts": {
+      "A": "It analyses foetal cells in amniotic fluid",
+      "B": "It is a contraceptive",
+      "C": "It is a surgical sterilisation",
+      "D": "It treats infertility"
+    },
+    "answer": "A",
+    "correctText": "It analyses foetal cells in amniotic fluid",
+    "explanation": "Amniocentesis examines foetal cells in amniotic fluid to detect genetic disorders. It is not a contraceptive.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 184,
+    "q": "Select the INCORRECT statement about vasectomy.",
+    "opts": {
+      "A": "It involves the vas deferens",
+      "B": "It blocks gamete transport",
+      "C": "It stops sperm formation in the testes",
+      "D": "It is done through a small incision on the"
+    },
+    "answer": "C",
+    "correctText": "It stops sperm formation in the testes",
+    "explanation": "Vasectomy blocks sperm transport but does not stop sperm formation.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 185,
+    "q": "Select the CORRECT statement about adoption.",
+    "opts": {
+      "A": "It is legally permitted in India",
+      "B": "It is a type of IUD",
+      "C": "It is a surgical method",
+      "D": "It requires gamete transfer"
+    },
+    "answer": "A",
+    "correctText": "It is legally permitted in India",
+    "explanation": "Adoption is a legal option for couples who cannot have children.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 186,
+    "q": "Select the INCORRECT precaution against STIs.",
+    "opts": {
+      "A": "Use condoms",
+      "B": "Avoid multiple partners",
+      "C": "Consult a qualified doctor when in doubt",
+      "D": "Hide symptoms and delay treatment"
+    },
+    "answer": "D",
+    "correctText": "Hide symptoms and delay treatment",
+    "explanation": "Hiding symptoms and delaying treatment is harmful; early treatment is advised.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 187,
+    "q": "Voluntary termination of pregnancy before full term.",
+    "opts": {
+      "A": "medical termination of pregnancy (MTP)",
+      "B": "infertility",
+      "C": "spermicides",
+      "D": "intra-uterine transfer (IUT)"
+    },
+    "answer": "A",
+    "correctText": "medical termination of pregnancy (MTP)",
+    "explanation": "MTP is voluntary termination of pregnancy before full term.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 188,
+    "q": "Inability to conceive despite unprotected sexual cohabitation for the period given in NCERT.",
+    "opts": {
+      "A": "infertility",
+      "B": "medical termination of pregnancy (MTP)",
+      "C": "spermicides",
+      "D": "intra-uterine transfer (IUT)"
+    },
+    "answer": "A",
+    "correctText": "infertility",
+    "explanation": "Infertility is the inability to conceive despite unprotected cohabitation for a long period (about two years).",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 189,
+    "q": "Chemicals in creams and foams used with barriers to kill sperms.",
+    "opts": {
+      "A": "spermicides",
+      "B": "infertility",
+      "C": "intra-uterine transfer (IUT)",
+      "D": "medical termination of pregnancy (MTP)"
+    },
+    "answer": "A",
+    "correctText": "spermicides",
+    "explanation": "Spermicidal creams, jellies and foams are used with barriers to kill sperms.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 190,
+    "q": "Transfer of an embryo with more than 8 blastomeres into the uterus.",
+    "opts": {
+      "A": "intra-uterine transfer (IUT)",
+      "B": "spermicides",
+      "C": "sexually transmitted infections (STIs)",
+      "D": "infertility"
+    },
+    "answer": "A",
+    "correctText": "intra-uterine transfer (IUT)",
+    "explanation": "Embryos with more than 8 blastomeres are transferred into the uterus (IUT).",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 191,
+    "q": "Infections transmitted through sexual intercourse.",
+    "opts": {
+      "A": "sexually transmitted infections (STIs)",
+      "B": "intra-uterine transfer (IUT)",
+      "C": "test-tube baby programme",
+      "D": "spermicides"
+    },
+    "answer": "A",
+    "correctText": "sexually transmitted infections (STIs)",
+    "explanation": "STIs or RTIs are infections transmitted through sexual intercourse.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 192,
+    "q": "The popular name for the IVF and embryo transfer programme.",
+    "opts": {
+      "A": "Test-tube baby programme",
+      "B": "sexually transmitted infections (STIs)",
+      "C": "intra-uterine transfer (IUT)",
+      "D": "spermicides"
+    },
+    "answer": "A",
+    "correctText": "Test-tube baby programme",
+    "explanation": "IVF with embryo transfer is popularly called the test-tube baby programme.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 193,
+    "q": "A diagram shows a small part of each fallopian tube cut and tied. The procedure is:",
+    "opts": {
+      "A": "Vasectomy",
+      "B": "Tubectomy",
+      "C": "GIFT",
+      "D": "MTP"
+    },
+    "answer": "B",
+    "correctText": "Tubectomy",
+    "explanation": "Cutting and tying a part of each fallopian tube is tubectomy.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 194,
+    "q": "A diagram shows each vas deferens cut and tied. This procedure prevents:",
+    "opts": {
+      "A": "Hormone secretion",
+      "B": "Sperm transport",
+      "C": "Erection",
+      "D": "Sperm formation"
+    },
+    "answer": "B",
+    "correctText": "Sperm transport",
+    "explanation": "Vasectomy cuts and ties the vas deferens, which blocks sperm transport.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 195,
+    "q": "A T-shaped device with copper wire is shown inside the uterus. It is:",
+    "opts": {
+      "A": "CuT",
+      "B": "Diaphragm",
+      "C": "Implant",
+      "D": "Cervical cap"
+    },
+    "answer": "A",
+    "correctText": "CuT",
+    "explanation": "A T-shaped copper device in the uterus is CuT.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 196,
+    "q": "Thin rods shown placed under the skin of the upper arm represent:",
+    "opts": {
+      "A": "Pills",
+      "B": "Implants",
+      "C": "IUDs",
+      "D": "Condoms"
+    },
+    "answer": "B",
+    "correctText": "Implants",
+    "explanation": "Thin rods placed under the skin are implants.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 197,
+    "q": "Ova + sperms → X in laboratory → embryo → transfer to female tract X is:",
+    "opts": {
+      "A": "In vitro fertilisation",
+      "B": "Implantation",
+      "C": "Cleavage block",
+      "D": "Insemination in the vagina"
+    },
+    "answer": "A",
+    "correctText": "In vitro fertilisation",
+    "explanation": "Ova and sperms fertilise in the laboratory (IVF); the embryo is then transferred.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 198,
+    "q": "Donor ovum → fallopian tube of another female This flowchart shows:",
+    "opts": {
+      "A": "ZIFT",
+      "B": "IUT",
+      "C": "GIFT",
+      "D": "ICSI"
+    },
+    "answer": "C",
+    "correctText": "GIFT",
+    "explanation": "Transfer of a donor ovum into the fallopian tube is GIFT.",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 199,
+    "q": "Semen collected → introduced into the uterus This shows:",
+    "opts": {
+      "A": "IUI",
+      "B": "IUD",
+      "C": "IVF",
+      "D": "MTP"
+    },
+    "answer": "A",
+    "correctText": "IUI",
+    "explanation": "Semen introduced into the uterus is intra-uterine insemination (IUI).",
+    "chapter": "Reproductive Health"
+  },
+  {
+    "n": 200,
+    "q": "A graph of world population rises from about 2 billion in 1900 to about X billion in 2000. X is:",
+    "opts": {
+      "A": "3",
+      "B": "4",
+      "C": "6",
+      "D": "10"
+    },
+    "answer": "C",
+    "correctText": "6",
+    "explanation": "World population rose from about 2 billion in 1900 to about 6 billion in 2000.",
+    "chapter": "Reproductive Health"
+  }
+]
