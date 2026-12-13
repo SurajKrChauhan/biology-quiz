@@ -124,3 +124,20 @@
   .portal-wide-grid .portal-card{min-height:88px;padding:13px 15px}
   .portal-wide-grid .portal-card h3{font-size:19px}
 }
+
+
+/* Blue Easy card for the second Reproduction test. */
+.easy-reproduction-card{
+ border-color:rgba(75,155,255,.62)!important;
+ background:linear-gradient(115deg,rgba(20,105,220,.34),rgba(37,99,235,.17),rgba(255,255,255,.045))!important;
+ box-shadow:0 12px 30px rgba(24,94,210,.16),inset 0 1px 0 rgba(170,210,255,.12)!important;
+}
+.easy-reproduction-card:hover{border-color:rgba(110,185,255,.95)!important;box-shadow:0 16px 36px rgba(24,94,210,.24),0 0 22px rgba(65,145,255,.16)!important}
+.easy-badge{
+ display:inline-flex;align-self:flex-start;width:max-content;
+ padding:4px 8px;border-radius:7px;
+ background:linear-gradient(100deg,#1769d2,#347ff0);
+ border:1px solid rgba(150,200,255,.4);
+ color:#fff!important;font-size:10px!important;font-weight:900!important;
+ letter-spacing:1px!important;
+}
