@@ -1,104 +1,72 @@
-<!--
-  The Mock Test — repository overview
-  Keep this README focused on the project and update it as new subjects/tests ship.
--->
+# The Mock Test
 
-<div align="center">
+<p align="center"><img src="assets/project-banner.svg" alt="The Mock Test project banner" width="100%"></p>
 
-# ✦ The Mock Test
+<p align="center"><strong>Chapter-wise exam practice with timed tests and instant explanations.</strong></p>
 
-### A focused, chapter-wise practice platform for students.
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Open-2563eb?style=for-the-badge)](https://surajkrchauhan.github.io/biology-quiz/)
-[![Repository](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SurajKrChauhan/biology-quiz)
-[![License](https://img.shields.io/badge/License-Not_specified-lightgrey?style=for-the-badge)](#)
-
-**Learn • Practise • Improve**
-
-</div>
+<p align="center">
+  <a href="https://surajkrchauhan.github.io/biology-quiz/"><img src="https://img.shields.io/badge/Live_Demo-Visit-2563eb?style=for-the-badge" alt="Live demo"></a>
+  <a href="https://github.com/SurajKrChauhan/biology-quiz"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github" alt="Source code"></a>
+</p>
 
 ---
 
-## About
+## Overview
 
-**The Mock Test** is a lightweight, browser-based exam practice project. It brings subject and chapter navigation together with a timed objective-question test experience.
+A browser-based practice platform for subject-wise and chapter-wise exam preparation.
 
-The platform is being developed step by step, with a reusable layout intended to support more tests and subjects over time.
+## Preview
 
-## Live project
+The banner above is the project's branded cover. A real in-app screenshot or short demo GIF can be added here after capturing the current deployed interface; no mock screenshot is presented as a live product capture.
 
-Try the currently published website:
+## Features
+
+- Class 12 learning paths with a Biology → Reproduction test collection
+- Timed objective-question practice
+- Numbered question navigation
+- Instant right/wrong feedback with answer explanations
+- Post-test score summary and correct, incorrect and skipped review
+- Responsive interface for mobile and desktop
+
+## Live demo
 
 **[Open The Mock Test →](https://surajkrchauhan.github.io/biology-quiz/)**
 
-## What's available
+## Getting started
 
-- **Learning paths:** Class 12 Board, NEET and UG sections in the portal.
-- **Biology practice:** A Reproduction test is currently listed under Class 12 Biology.
-- **Timed tests:** Test duration and question count are configured in a test catalogue.
-- **Question navigation:** Jump between numbered questions.
-- **Instant feedback:** See whether a selected answer is correct, with the correct answer and explanation.
-- **Answer review:** After submission, review correct, incorrect and skipped questions separately.
-- **Score summary:** View score percentage, accuracy, attempted, correct, incorrect and skipped totals.
-- **Responsive interface:** Designed to work on mobile and desktop screens.
+### Requirements
 
-> **Development status:** This is an actively evolving project. Some subjects, chapters and test collections are placeholders marked as coming soon.
+- A modern web browser
+- Git (optional, for cloning)
 
-## Current test
+### Installation
 
-| Section | Test | Questions | Duration |
-|---|---|---:|---:|
-| Class 12 Board → Biology → Reproduction | Unit VI: Reproduction | 155 | 90 minutes |
+Clone or download this repository, then serve the project folder with a local static server. For example, run `python -m http.server 8000` and open `http://localhost:8000`. The app loads JSON data files, so use a local server rather than opening the HTML file directly.
 
-## Built with
+## Tech and implementation
 
-- HTML
-- CSS
-- JavaScript
-- JSON for test configuration and question data
-- GitHub Pages for hosting
+This repository is maintained as a web project. See the source files for the exact implementation and dependencies. Deployment: [Live application](https://surajkrchauhan.github.io/biology-quiz/).
 
 ## Project structure
 
-```text
-biology-quiz/
-├── index.html       # Main test interface
-├── portal.css       # Subject and chapter portal styles
-├── portal.js        # Portal navigation and test selection
-├── script.js        # Test flow, timer, scoring and review
-├── tests.json       # Test catalogue and configuration
-└── questions.json   # Question bank
-```
-
-## Run locally
-
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in a browser.
-
-For the most reliable local experience, serve the folder with a simple local web server so the JSON files can be fetched correctly.
+The repository keeps its application source and supporting files at the paths shown in the GitHub file browser. Check the root directory for the current entry point and configuration.
 
 ## Roadmap
 
-- [x] Build the initial test-taking interface.
-- [x] Add timed objective-question practice.
-- [x] Add question navigation and answer feedback.
-- [x] Add score summary and answer explanations.
-- [x] Create a subject and chapter portal.
-- [ ] Expand the question and test library.
-- [ ] Add more subjects and chapters.
-- [ ] Continue improving accessibility and mobile experience.
+- [x] Publish the project repository
+- [x] Provide a live demo
+- [x] Document core features and local setup
+- [ ] Add verified application screenshots and a short walkthrough GIF
+- [ ] Continue improving accessibility, reliability and mobile polish
 
-## Contributing
+## Security and privacy
 
-This project is being built iteratively. Suggestions, bug reports and ideas for improving the practice experience are welcome through GitHub Issues.
+Do not commit API keys, access tokens, passwords or other secrets. Keep private configuration in local environment files and hosting-provider environment settings.
+
+## Feedback
+
+Found an issue or have an improvement idea? Open a [GitHub Issue](https://github.com/SurajKrChauhan/biology-quiz/issues).
 
 ---
 
-<div align="center">
-
-**The Mock Test** · Built with care for better practice.
-
-[Live Website](https://surajkrchauhan.github.io/biology-quiz/) · [Source Code](https://github.com/SurajKrChauhan/biology-quiz)
-
-</div>
+<p align="center">Built with curiosity by <strong>Suraj Kumar Chauhan</strong>.</p>
