@@ -77,13 +77,15 @@
   state.chapter='Reproduction';
   let tests=[];
   try{
-   const res=await fetch('tests.json?v=20261213-1');
+   const res=await fetch('tests.json?v=20261215-1');
    if(res.ok)tests=await res.json();
   }catch(error){console.error('Reproduction tests could not be loaded',error);}
-  const cards=tests.map(t=>t.id==='002'
-   ? '<button type="button" class="portal-test portal-test-file portal-file-card easy-reproduction-card" data-action="open-test:002"><span class="portal-file-icon" aria-hidden="true">📘</span><span class="portal-file-copy"><span class="easy-badge">EASY · TEST 002</span><strong>Reproduction Chapter 1</strong><small>200 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>'
-   : '<button type="button" class="portal-test portal-test-file portal-file-card" data-action="open-test:'+t.id+'"><span class="portal-file-icon" aria-hidden="true">📄</span><span class="portal-file-copy"><strong>Unit VI: Reproduction ✓</strong><small>155 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>'
-  ).join('');
+  const cards=tests.map(t=>{
+   if(t.id==='001') return '<button type="button" class="portal-test portal-test-file portal-file-card" data-action="open-test:001"><span class="portal-file-icon" aria-hidden="true">📄</span><span class="portal-file-copy"><strong>Unit VI: Reproduction ✓</strong><small>155 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>';
+   if(t.id==='002') return '<button type="button" class="portal-test portal-test-file portal-file-card easy-reproduction-card" data-action="open-test:002"><span class="portal-file-icon" aria-hidden="true">📘</span><span class="portal-file-copy"><span class="easy-badge">EASY · TEST 002</span><strong>Reproduction Chapter 1</strong><small>200 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>';
+   if(t.id==='003') return '<button type="button" class="portal-test portal-test-file portal-file-card" data-action="open-test:003"><span class="portal-file-icon" aria-hidden="true">📗</span><span class="portal-file-copy"><span class="easy-badge">MEDIUM & HARD · TEST 003</span><strong>Reproductive 003 Test</strong><small>200 Objective Questions · 90 Minutes</small></span><span class="portal-arrow">Open test →</span></button>';
+   return '<button type="button" class="portal-test portal-test-file portal-file-card" data-action="open-test:'+t.id+'"><span class="portal-file-icon" aria-hidden="true">📄</span><span class="portal-file-copy"><strong>'+t.title+'</strong><small>'+t.totalQuestions+' Objective Questions · '+t.durationMinutes+' Minutes</small></span><span class="portal-arrow">Open test →</span></button>';
+  }).join('');
   root.innerHTML=shell('BIOLOGY · CHAPTER FOLDER','Reproduction','Choose a test to begin.','yes')+
    '<div id="portal-content"><div class="portal-folder-files">'+(cards||'<p class="portal-empty">No tests available.</p>')+'</div></div>';
   showPortal();
@@ -106,7 +108,7 @@
   else if(kind==='unit'&&value==='reproduction'){
    showReproductionFolder();
   } else if(kind==='open-test'){
-   const res=await fetch('tests.json?v=20261213-1');
+   const res=await fetch('tests.json?v=20261215-1');
    if(!res.ok)return;
    const tests=await res.json();
    const test=tests.find(t=>t.id===value);
