@@ -16,5 +16,14 @@
     "durationMinutes": 90,
     "questionsFile": "questions-002.json",
     "totalQuestions": 200
+  },
+  {
+    "id": "003",
+    "title": "Reproductive 003 Test",
+    "subject": "Class 12 Biology",
+    "description": "Medium & Hard · 200 Objective Questions",
+    "durationMinutes": 90,
+    "questionsFile": "questions-003.json",
+    "totalQuestions": 200
   }
 ]
