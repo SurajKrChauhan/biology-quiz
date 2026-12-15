@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function showCatalog(){clearInterval(interval);$('subjects').classList.add('hide');$('catalog').classList.remove('hide');$('intro').classList.add('hide');$('questions').classList.add('hide');$('questions').innerHTML='';$('result').classList.add('hide');$('summary').innerHTML='';$('reviewList').innerHTML='';document.querySelector('.bottom').classList.add('hide');$('timer').classList.add('hide');$('progress').classList.add('hide');window.scrollTo(0,0);}
 async function loadCatalog(){
- const response=await fetch('tests.json?v=20261213-1'); if(!response.ok) throw new Error('Test list unavailable');
+ const response=await fetch('tests.json?v=20261215-1'); if(!response.ok) throw new Error('Test list unavailable');
  const tests=await response.json();
  $('testList').innerHTML=tests.map(t=>`<article class="qcard"><div class="row"><div><div class="muted">TEST ${esc(t.id)}</div><h3>${esc(t.title)}</h3><div class="muted">${esc(t.subject)} · ${t.totalQuestions} Questions · ${t.durationMinutes} Minutes</div><p class="muted">${esc(t.description||'Practice test')}</p></div><button class="btn" data-test="${esc(t.id)}">Open Test</button></div></article>`).join('') || '<p class="muted">Abhi koi test upload nahi hua.</p>';
  $('testList').querySelectorAll('[data-test]').forEach(b=>b.addEventListener('click',()=>openTest(tests.find(t=>t.id===b.dataset.test))));
